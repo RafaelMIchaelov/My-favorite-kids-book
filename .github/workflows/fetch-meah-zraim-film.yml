@@ -1,0 +1,68 @@
+name: Fetch Meah Zraim film assets
+
+# The Claude Code sandbox cannot reach the Higgsfield CDN, so this job downloads
+# the 16:9 frames and the animated clips listed in
+# production/meah-zraim-film-manifest.json and commits them back to the branch.
+# Frames are saved as 1920px JPEGs; clips are kept exactly as generated.
+on:
+  push:
+    paths:
+      - production/meah-zraim-film-manifest.json
+      - .github/workflows/fetch-meah-zraim-film.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-meah-zraim-film-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow==11.1.0
+      - name: Download frames and clips
+        run: |
+          python3 - <<'PY'
+          import io, json, pathlib, urllib.request
+          from PIL import Image
+          manifest = json.load(open("production/meah-zraim-film-manifest.json"))
+          root = pathlib.Path("assets/film/meah-zraim")
+          frames = root / "frames"; frames.mkdir(parents=True, exist_ok=True)
+          clips = root / "clips"; clips.mkdir(parents=True, exist_ok=True)
+          failed = []
+          for f in manifest["items"]:
+              name, kind = f["name"], f["kind"]
+              out = (frames / f"{name}.jpg") if kind == "image" else (clips / f"{name}.mp4")
+              if out.exists():
+                  continue
+              try:
+                  req = urllib.request.Request(f["url"], headers={"User-Agent": "Mozilla/5.0"})
+                  data = urllib.request.urlopen(req, timeout=300).read()
+                  if kind == "image":
+                      im = Image.open(io.BytesIO(data)).convert("RGB")
+                      w, h = im.size
+                      im.resize((1920, round(h * 1920 / w)), Image.LANCZOS).save(
+                          out, "JPEG", quality=90, optimize=True, progressive=True)
+                      print("ok image", name, w, h)
+                  else:
+                      out.write_bytes(data)
+                      print("ok clip", name, len(data))
+              except Exception as e:
+                  failed.append(name); print("FAILED", name, e)
+          print("failed:", failed)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/film/meah-zraim
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Add Meah Zraim film frames and clips"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

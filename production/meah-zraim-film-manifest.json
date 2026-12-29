@@ -1,0 +1,7 @@
+{
+ "note": "16:9 frames (outpainted from the picked book pictures) and animated clips for the Meah Zraim film. Fetched by .github/workflows/fetch-meah-zraim-film.yml into assets/film/meah-zraim/{frames,clips}.",
+ "items": [
+  {"name": "p10_wide", "kind": "image", "job": "9c4103e7-0daa-4b7b-b995-f5fa79d3582f", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_234914_9c4103e7-0daa-4b7b-b995-f5fa79d3582f.png"},
+  {"name": "p11_wide", "kind": "image", "job": "61a33e4c-cfe4-436d-b0ab-e8583be25be3", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_234915_61a33e4c-cfe4-436d-b0ab-e8583be25be3.png"}
+ ]
+}

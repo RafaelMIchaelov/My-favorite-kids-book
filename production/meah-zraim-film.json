@@ -1,0 +1,231 @@
+{
+ "id": "meah-zraim-film",
+ "goal": "Animate the finished pictures of the book מאה זרעים, page by page, into a narrated film for YouTube: 16:9, English narration, gentle oriental music (flute, guitar, oud and other eastern instruments).",
+ "request": "User message 2026-12-30: animate the stories, start with מאה זרעים; Higgsfield for the animation; English narration; soft oriental music, maybe from the user's Suno. Follow-up: start with one page, check how it works, look for a cheaper model for drafts.",
+ "format": {
+  "aspect_ratio": "16:9",
+  "clips": "720p, silent, 7-10 s",
+  "final": "1080p mp4 for YouTube"
+ },
+ "pipeline": [
+  "widen the picked 3:4 picture to 16:9 with Higgsfield outpaint_image (2 credits)",
+  "image-to-video from that frame",
+  "fetch via .github/workflows/fetch-meah-zraim-film.yml",
+  "QA frames locally with ffmpeg",
+  "narration, music and edit after the user approves the animation"
+ ],
+ "rules": [
+  "only boys among the children",
+  "Amitai's pot shows exactly three leaves",
+  "flowers are carried in pots",
+  "no text in the picture",
+  "style of the book unchanged"
+ ],
+ "style": "Gentle hand-painted 2D animation of a children's picture book. Keep the exact flat matte gouache look, the textured paper, gold line work, colours, faces and costumes of the first frame. Calm, slow, natural movement; only the characters and objects already in the picture.",
+ "pages": [
+  {
+   "id": "cover",
+   "source_pick": "cover_r2_1",
+   "source_job": "525c185a-d544-4b28-b003-54004aabf016",
+   "he": "מָשָׁל עַל מֶלֶךְ, נְסִיכָה וְעָצִיץ קָטָן",
+   "narration_en": "One Hundred Seeds. A parable of a king, a princess, and a little clay pot.",
+   "clip_seconds": 8,
+   "motion": "The curly-haired boy stands in the palace garden holding his small terracotta pot with a tiny three-leaf sprout. He blinks, smiles warmly and brings the pot a little closer to his chest. The fountain water sparkles, the cypresses and flowers sway in a soft breeze, tiny golden light specks drift in the air. Very slow push-in toward the boy."
+  },
+  {
+   "id": "p01",
+   "source_pick": "p01_r2_1",
+   "source_job": "f2da2636-f4b1-4bcf-bd73-7360be71591b",
+   "he": "פַּעַם, בְּמַמְלָכָה שֶׁל גַּנִּים, חַי מֶלֶךְ טוֹב. הָיְתָה לוֹ נְסִיכָה קְטַנָּה, בַּת שְׁמוֹנֶה.",
+   "narration_en": "Once upon a time, in a kingdom of gardens, there lived a good king. He had a little princess, eight years old.",
+   "clip_seconds": 10,
+   "motion": "The good king and the little princess walk slowly hand in hand along the garden water channel. The princess looks up at her father and smiles, and the king smiles back at her. The water ripples and glints, rose petals float on it, the cypress trees and roses sway in a light breeze. Slow, smooth camera drift with them."
+  },
+  {
+   "id": "p02",
+   "source_pick": "p02_r2_2",
+   "source_job": "9917f8c1-ad2f-444f-9d72-ae302549eba7",
+   "he": "אָמַר הַמֶּלֶךְ: \"אֲחַפֵּשׂ לָהּ חָתָן רָאוּי, לַיּוֹם שֶׁבּוֹ תִּגְדַּל.\"",
+   "narration_en": "The king said: 'I will look for a worthy groom for her, for the day when she grows up.'",
+   "clip_seconds": 10,
+   "motion": "Sunset on the palace balcony. The king strokes his white beard thoughtfully and gazes out over the kingdom. Beside him the princess smiles at a little blue bird on the balustrade; the bird hops and flutters its wings. The setting sun glows and the sky shimmers softly. Slow push-in toward the king."
+  },
+  {
+   "id": "p03",
+   "source_pick": "p03_r3_1",
+   "source_job": "16f7a023-51d6-4e63-b548-ae7f09c8dd54",
+   "he": "יָצְאָה קְרִיאָה: כָּל הַיְּלָדִים, מִבְּנֵי שְׁמוֹנֶה וְעַד עֶשֶׂר, בּוֹאוּ לָאַרְמוֹן!",
+   "narration_en": "A call went out: 'All the boys, from eight to ten years old, come to the palace!'",
+   "clip_seconds": 9,
+   "motion": "At the palace gate a young herald raises a long golden trumpet and blows. The banners flutter in the wind. Below, boys from all over the kingdom hurry along the garden paths and climb the wide stairs toward the palace. Slow camera tilt up toward the herald."
+  },
+  {
+   "id": "p04",
+   "source_pick": "p04_r3_1",
+   "source_job": "7c81b68a-f8aa-4643-ae6e-aca7034d1015",
+   "he": "וּבָאוּ מֵאָה יְלָדִים, מִכָּל פִּנּוֹת הַמַּמְלָכָה.",
+   "narration_en": "And one hundred boys came, from every corner of the kingdom.",
+   "clip_seconds": 7,
+   "motion": "On the palace terrace the king, the princess and the two old sages look down kindly at the crowd of boys below. The king raises his hand in welcome. The boys look up in excitement; some rise on their toes, some whisper to each other. Slow pan across the crowd of boys."
+  },
+  {
+   "id": "p05",
+   "source_pick": "p05_r3_1",
+   "source_job": "c4c44b83-49a0-4fde-9148-50d28930621d",
+   "he": "לְכָל יֶלֶד נָתַן הַמֶּלֶךְ זֶרַע אֶחָד, קָטָן כְּמוֹ גַּרְגִּיר.",
+   "narration_en": "To each boy, the king gave one seed, as tiny as a grain of sand.",
+   "clip_seconds": 8,
+   "motion": "The king bends down and gently places one tiny seed into a boy's open palm. The boy looks at the seed in wonder. The boys waiting in line lean forward curiously with open hands. A soft breeze moves the trees. Slow push-in toward the king's hand and the seed."
+  },
+  {
+   "id": "p06",
+   "source_pick": "p06_r3_1",
+   "source_job": "c754ae4a-ed10-4fb4-b720-efdf45dd7864",
+   "he": "\"גַּדְּלוּ אוֹתוֹ שְׁלֹשָׁה חֳדָשִׁים. מִי שֶׁיָּבִיא אֶת הַצֶּמַח הֲכִי יָפֶה, יִהְיֶה הַנָּסִיךְ!\"",
+   "narration_en": "'Grow it for three months. Whoever brings the most beautiful plant will be the prince!'",
+   "clip_seconds": 8,
+   "motion": "On the palace steps the king raises his arm and announces the contest. The princess claps her hands happily. The boys below cheer and raise their fists in the air. White doves fly across the sky and the banners wave. Slow push-in."
+  },
+  {
+   "id": "p07",
+   "source_pick": "p07_r2_1",
+   "source_job": "f380d1ac-a844-44be-a039-c5b79a4fe94f",
+   "he": "גַּם אֲמִתַּי קִבֵּל זֶרַע. הוּא שָׁתַל אוֹתוֹ בְּעָצִיץ חֶרֶס, וְהִשְׁקָה בְּכָל בֹּקֶר.",
+   "narration_en": "Amitai got a seed too. He planted it in a clay pot, and watered it every morning.",
+   "clip_seconds": 9,
+   "motion": "Early morning. Kneeling on his doorstep, the curly-haired boy gently presses a tiny seed into the soil of his small terracotta pot and pats the earth, then tilts the little jug and pours a thin stream of water into the pot. The rooster on the wall lifts its head, the rising sun glows behind the hills. Slow push-in toward the boy and the pot."
+  },
+  {
+   "id": "p08",
+   "source_pick": "p08_r3_2",
+   "source_job": "dc417507-9f1d-4aad-acd6-62491bb3859a",
+   "he": "שְׁלֹשָׁה חֳדָשִׁים כָּל הַמַּמְלָכָה הִשְׁקְתָה, שָׁרָה וְלָחֲשָׁה לָעֲצִיצִים.",
+   "narration_en": "For three months, the whole kingdom watered, sang, and whispered to their pots.",
+   "clip_seconds": 8,
+   "motion": "A happy town in the morning. Boys on balconies and rooftops water their pots from jugs, lean close to the plants and whisper and sing to them. Water trickles, leaves and flowers sway, banners and awnings flutter in the breeze. Slow pan across the rooftops."
+  },
+  {
+   "id": "p09",
+   "source_pick": "p09_2",
+   "source_job": "a3ce4739-c667-4ae0-807d-f4764d524e83",
+   "he": "אֵצֶל אֲמִתַּי, רַק אֲדָמָה. יוֹם, שָׁבוּעַ, חֹדֶשׁ... וְהוּא לֹא וִתֵּר.",
+   "narration_en": "But in Amitai's pot, there was only earth. A day, a week, a month... and he did not give up.",
+   "clip_seconds": 10,
+   "motion": "The curly-haired boy sits on the step with his chin in his hands and looks patiently at his pot of bare brown soil. He blinks, sighs softly and keeps waiting. In the painted panels above, the sun, the rain cloud and the moon glow gently one after another, as if days and nights pass, and the light in the picture changes softly. The pot holds only bare soil. Slow push-in toward the boy."
+  },
+  {
+   "id": "p10",
+   "source_pick": "p10_r3_1",
+   "source_job": "362f07a3-6dea-4f25-90f0-131bca620107",
+   "he": "וּבְבֹקֶר אֶחָד, סוֹף סוֹף, הֵצִיצוּ שְׁלֹשָׁה עָלִים קְטַנִּים.",
+   "narration_en": "And one morning, at long last, three tiny leaves peeked out.",
+   "clip_seconds": 8,
+   "motion": "A warm morning sunbeam falls on the small terracotta pot. In the soil, the tiny green sprout slowly unfurls its three small leaves and lifts them toward the light. The curly-haired boy, kneeling on the doorstep, opens his eyes wide in wonder, then a slow, happy smile spreads over his face and he leans a little closer to the pot, his hands on his knees. A small butterfly flutters by the blue door. Tiny golden specks of light drift and twinkle in the sunbeam, and a soft breeze stirs the leaves. Very slow, gentle push-in toward the boy and the pot."
+  },
+  {
+   "id": "p11",
+   "source_pick": "p11_r3_1",
+   "source_job": "df3078e2-b4b7-4285-8a1b-02c183313b0b",
+   "he": "הִגִּיעַ הַיּוֹם. פְּרָחִים עֲנָקִיִּים צָעֲדוּ אֶל הָאַרְמוֹן, בְּכָל צִבְעֵי הַקֶּשֶׁת.",
+   "narration_en": "The great day came. Giant flowers marched to the palace, in all the colors of the rainbow.",
+   "clip_seconds": 9,
+   "motion": "The great day. A joyful procession of boys walks along the path toward the palace gate, each boy carrying a giant flower in a pot: a red rose, a pink lotus, a sunflower, a purple iris, a white peony. The huge flowers bob and sway as they walk. Drummers beat their drums and the banners wave. Slow camera drift alongside the procession."
+  },
+  {
+   "id": "p12",
+   "source_pick": "p12_r3_3",
+   "source_job": "ae63ddb2-a4d6-4c7f-8f52-c7feb87d2daf",
+   "he": "אֲמִתַּי רָאָה אֶת הַפְּרָחִים שֶׁלָּהֶם, הִסְתַּכֵּל עַל שְׁלֹשֶׁת הָעָלִים שֶׁלּוֹ... וְנִשְׁאַר בַּבַּיִת.",
+   "narration_en": "Amitai saw their flowers, and looked at his three little leaves... and he stayed at home.",
+   "clip_seconds": 10,
+   "motion": "Inside the dim doorway of his house, the curly-haired boy holds his small pot with three little leaves. Outside, in the bright street, the boys carry their giant flowers past toward the palace. The boy watches them, then looks down at his little leaves; his face becomes quiet and sad, and he stays in the doorway. Slow push-in toward the boy."
+  },
+  {
+   "id": "p13",
+   "source_pick": "p13_r3_1",
+   "source_job": "3653332a-2385-4d25-9ddb-f7e3900f86f9",
+   "he": "בָּאַרְמוֹן סָפְרוּ הַחֲכָמִים: תִּשְׁעִים וְתִשְׁעָה. \"חָסֵר יֶלֶד אֶחָד,\" אָמְרוּ לַמֶּלֶךְ.",
+   "narration_en": "At the palace, the wise men counted: ninety-nine. 'One boy is missing,' they told the king.",
+   "clip_seconds": 9,
+   "motion": "In the palace courtyard the king stands between the two old sages, who hold a long scroll. One sage runs his finger along the scroll as he counts, then turns to the king and holds up one finger: one is missing. The king strokes his beard thoughtfully. The boys around with their flower pots look at each other. Slow push-in."
+  },
+  {
+   "id": "p14",
+   "source_pick": "p14_r3_1",
+   "source_job": "d40fa2bc-fe4e-430d-b13c-18c72f5a822c",
+   "he": "\"מִצְאוּ אוֹתוֹ,\" אָמַר הַמֶּלֶךְ. וּמָצְאוּ אֶת אֲמִתַּי, עָצוּב: \"יֵשׁ לִי רַק עָלִים, וַאֲנִי מִתְבַּיֵּשׁ.\"",
+   "narration_en": "'Find him,' said the king. And they found Amitai, sad. 'I only have leaves,' he said, 'and I'm ashamed.'",
+   "clip_seconds": 10,
+   "motion": "At the blue door of the boy's house, two royal messengers bow politely. The curly-haired boy holds his little pot close to his chest and looks down shyly. His mother, standing behind him, rests a gentle hand on his shoulder and smiles kindly at him. A light breeze moves the trees. Slow push-in toward the boy."
+  },
+  {
+   "id": "p15",
+   "source_pick": "p15_r3_1",
+   "source_job": "d0851b4c-cebc-4aff-8ab4-92f5fcc92c71",
+   "he": "הֵבִיאוּ אֶת אֲמִתַּי לָאַרְמוֹן. הַמֶּלֶךְ הִבִּיט בָּעָלִים, חִיֵּךְ, וְאָמַר: \"הִנֵּה הַנָּסִיךְ!\"",
+   "narration_en": "They brought Amitai to the palace. The king looked at the leaves, smiled, and said: 'Here is the prince!'",
+   "clip_seconds": 10,
+   "motion": "In the throne hall the king leans forward from his throne toward the curly-haired boy, who holds up his small pot with three little leaves. The king looks at the leaves, his face breaks into a warm smile, and he opens his hand toward the boy. The princess smiles; the boys around gasp and look at each other in surprise. Slow push-in toward the king and the boy."
+  },
+  {
+   "id": "p16",
+   "source_pick": "p16_r3_1",
+   "source_job": "f38bd7da-886d-44cc-b9ce-97248a933638",
+   "he": "כֻּלָּם הִתְפַּלְּאוּ. \"הַזְּרָעִים שֶׁנָּתַתִּי הָיוּ חַלָּשִׁים,\" אָמַר הַמֶּלֶךְ, \"מֵהֶם לֹא יָכוֹל לִצְמֹחַ שׁוּם פֶּרַח.\"",
+   "narration_en": "Everyone was amazed. 'The seeds I gave you were weak,' said the king. 'No flower could ever grow from them.'",
+   "clip_seconds": 10,
+   "motion": "The king raises one finger and speaks kindly. The two old sages look at each other in surprise. The boys holding their giant flowers slowly lower their eyes, embarrassed. The curly-haired boy in the middle holds his little pot and listens. Slow pan across the scene."
+  },
+  {
+   "id": "p17",
+   "source_pick": "p17_r3_1",
+   "source_job": "249d33eb-61c9-470c-b180-9328505fc53b",
+   "he": "\"רַק אֲמִתַּי הֵבִיא אֶת מַה שֶּׁבֶּאֱמֶת צָמַח. וְזֶה הַיָּפֶה מִכֻּלָּם.\"",
+   "narration_en": "'Only Amitai brought what truly grew. And that is the most beautiful of all.'",
+   "clip_seconds": 8,
+   "motion": "Close-up. The curly-haired boy holds his small terracotta pot with three little leaves that glow with a soft golden light. The princess gently touches one leaf with her fingertip and smiles. Above them the king smiles warmly and the two old sages nod. Tiny golden sparkles rise from the leaves. Very slow push-in on the glowing leaves."
+  },
+  {
+   "id": "p18",
+   "source_pick": "p18_1",
+   "source_job": "9d90797a-f28e-480e-923a-f5809873304f",
+   "he": "הָעָלִים הַקְּטַנִּים גָּדְלוּ לְעֵץ, וַאֲמִתַּי גָּדַל אִתָּם. כִּי מַה שֶּׁאֲמִתִּי, צוֹמֵחַ.",
+   "narration_en": "The little leaves grew into a tree, and Amitai grew along with them. For what is true... grows.",
+   "clip_seconds": 10,
+   "motion": "Years later, in the palace garden. The young man and the princess pour water from clay jugs into the great blue pot of a young tree covered in white blossom. The leaves rustle in the breeze and a few white petals drift down. The old king, sitting nearby, smiles and nods. Slow camera pull-back revealing the garden."
+  },
+  {
+   "id": "moral",
+   "source_pick": null,
+   "source_job": null,
+   "he": "גַּם שְׁלֹשָׁה עָלִים קְטַנִּים, כְּשֶׁהֵם אֲמִתִּיִּים, יָפִים מִכָּל הַפְּרָחִים. וְאוֹהֲבִים אֶתְכֶם בְּדִיּוּק כְּמוֹ שֶׁאַתֶּם.",
+   "narration_en": "Even three small leaves, when they are true, are more beautiful than all the flowers. And you are loved, just as you are.",
+   "clip_seconds": 10,
+   "motion": "Reuse the cover or p18 frame with a slow zoom-out and a warm golden light; no new generation planned."
+  }
+ ],
+ "frames": {
+  "p10": "9c4103e7-0daa-4b7b-b995-f5fa79d3582f",
+  "p11": "61a33e4c-cfe4-436d-b0ab-e8583be25be3"
+ },
+ "cost_notes_8s": {
+  "seedance_2_0_mini 480p": 4,
+  "seedance_2_0_mini 720p": 8,
+  "grok_video_v15_lite 720p": 8,
+  "minimax_hailuo 768 (6s)": 6,
+  "kling2_6 (10s silent)": 10,
+  "kling3_0 std silent": 10,
+  "seedance_2_6_flash 720p": 12,
+  "kling3_0_turbo 720p": 12,
+  "kling_4_0_flash 720p": 12,
+  "veo3_1_lite silent": 12,
+  "wan3_0 720p silent": 12,
+  "kling4_0 720p": 20,
+  "happy_horse 720p": 20,
+  "gemini_omni_flash_1_2 720p": 18,
+  "seedance_2_5 480p draft": 24,
+  "seedance_2_6 720p": 56,
+  "seedance_2_5 1080p": 128,
+  "outpaint": 2
+ }
+}

@@ -1,7 +1,53 @@
 {
  "note": "16:9 frames (outpainted from the picked book pictures) and animated clips for the Meah Zraim film. Fetched by .github/workflows/fetch-meah-zraim-film.yml into assets/film/meah-zraim/{frames,clips}.",
  "items": [
-  {"name": "p10_wide", "kind": "image", "job": "9c4103e7-0daa-4b7b-b995-f5fa79d3582f", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_234914_9c4103e7-0daa-4b7b-b995-f5fa79d3582f.png"},
-  {"name": "p11_wide", "kind": "image", "job": "61a33e4c-cfe4-436d-b0ab-e8583be25be3", "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_234915_61a33e4c-cfe4-436d-b0ab-e8583be25be3.png"}
+  {
+   "name": "p10_wide",
+   "kind": "image",
+   "job": "9c4103e7-0daa-4b7b-b995-f5fa79d3582f",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_234914_9c4103e7-0daa-4b7b-b995-f5fa79d3582f.png"
+  },
+  {
+   "name": "p11_wide",
+   "kind": "image",
+   "job": "61a33e4c-cfe4-436d-b0ab-e8583be25be3",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_234915_61a33e4c-cfe4-436d-b0ab-e8583be25be3.png"
+  },
+  {
+   "name": "p10_start_1",
+   "kind": "image",
+   "job": "ece31d06-ada8-4c21-b6b3-3a24644ba4f6",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_235500_ece31d06-ada8-4c21-b6b3-3a24644ba4f6.png"
+  },
+  {
+   "name": "p10_start_2",
+   "kind": "image",
+   "job": "ef5c69f0-b42c-409a-ad1a-adfc0f23cb56",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_235500_ef5c69f0-b42c-409a-ad1a-adfc0f23cb56.png"
+  },
+  {
+   "name": "p10_t1_grok15lite",
+   "kind": "video",
+   "job": "d78c02c5-937d-4cbb-af95-ccbf9713948a",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_235447_d78c02c5-937d-4cbb-af95-ccbf9713948a.mp4"
+  },
+  {
+   "name": "p10_t1_seedance26flash",
+   "kind": "video",
+   "job": "1f15eefd-3a75-453d-8a9f-18c525296c93",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_235448_1f15eefd-3a75-453d-8a9f-18c525296c93.mp4"
+  },
+  {
+   "name": "p10_t1_veo31lite",
+   "kind": "video",
+   "job": "f7ddea93-9ed6-467e-8704-035acab3ae41",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_235448_f7ddea93-9ed6-467e-8704-035acab3ae41.mp4"
+  },
+  {
+   "name": "p10_t1_wan30",
+   "kind": "video",
+   "job": "bf4ab293-44b6-4128-8d69-5d97a9387672",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_235447_bf4ab293-44b6-4128-8d69-5d97a9387672.mp4"
+  }
  ]
 }

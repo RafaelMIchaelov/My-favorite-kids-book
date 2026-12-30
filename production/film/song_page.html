@@ -66,8 +66,6 @@ main>p{margin:8px 0 26px;color:var(--soft);max-width:62ch}
 .scene h3 b{color:var(--ink);font-weight:600}
 .scene q{display:block;quotes:none;font:500 21px/1.42 var(--serif)}
 .scene .quiet{color:var(--soft);font:400 18px/1.42 var(--serif)}
-.scene .t{margin:10px 0 0;padding-top:9px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
-.scene .t b{color:var(--gold);font-weight:600}
 @media (min-width:700px){
   .top{grid-template-columns:minmax(0,44fr) minmax(0,56fr)}
   .cover{min-height:600px}.cover img{position:absolute;inset:0}
@@ -86,7 +84,7 @@ main>p{margin:8px 0 26px;color:var(--soft);max-width:62ch}
   <div class="do">
     <h2>להכנת השיר ב-<bdi>Suno</bdi></h2>
     <div class="lang" role="group" aria-label="שפת השיר">
-      <button type="button" id="lang-he" aria-pressed="true">עברית</button><button type="button" id="lang-en" aria-pressed="false" lang="en">English</button>
+      <button type="button" id="lang-en" aria-pressed="true" lang="en">English</button><button type="button" id="lang-he" aria-pressed="false">עברית</button>
     </div>
     <ol>
       <li><span>פותחים את השיר "התוף של מרים" ולוחצים על <bdi>⋯</bdi>. שם בוחרים <b><bdi>Remix</bdi></b> (רמיקס), ואז <b><bdi>Reuse prompt</bdi></b> (השתמש שוב בפרומפט). כך נכנס אותו סגנון בדיוק.</span></li>
@@ -107,7 +105,7 @@ main>p{margin:8px 0 26px;color:var(--soft);max-width:62ch}
 </section>
 <main>
   <h2>הסרט, סצנה אחרי סצנה</h2>
-  <p>השורות שמושרות על כל ציור, והמעבר המצויר שמביא אותנו אליו.</p>
+  <p>תמונות מתוך הסרט המוכן, הדקה שבה מתחילה כל סצנה, והשורות שיושרו עליה.</p>
   <div class="film" id="film"></div>
 </main>
 <script>
@@ -115,8 +113,8 @@ main>p{margin:8px 0 26px;color:var(--soft);max-width:62ch}
   const D = /*DATA*/null;
   const $ = id => document.getElementById(id);
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
-  let lang = 'he';
-  try { if (localStorage.getItem('song-lang') === 'en') lang = 'en'; } catch {}
+  let lang = 'en';
+  try { if (localStorage.getItem('song-lang-2') === 'he') lang = 'he'; } catch {}
 
   const draw = () => {
     for (const l of ['he', 'en']) $('lang-' + l).setAttribute('aria-pressed', String(l === lang));
@@ -126,11 +124,10 @@ main>p{margin:8px 0 26px;color:var(--soft);max-width:62ch}
     $('film').replaceChildren(...D.scenes.map(c => {
       const f = el('figure', 'scene'), im = el('img');
       im.src = 'img/' + c.id + '.jpg'; im.alt = ''; im.width = 800; im.height = 450; im.loading = 'lazy';
-      const h = el('h3'); h.append(el('b', '', c.id === 'cover' ? 'פתיחה' : 'עמוד ' + c.n));
+      const h = el('h3'); h.append(el('b', '', c.id === 'cover' ? 'פתיחה' : 'עמוד ' + c.n), ' · ', el('bdi', '', c.at));
       f.append(im, h);
       if (c[lang].length) for (const t of c[lang]) { const q = el('q', '', t); q.dir = lang === 'he' ? 'rtl' : 'ltr'; q.lang = lang; f.append(q); }
       else f.append(el('span', 'quiet', 'מוזיקה בלי מילים'));
-      if (c.t) { const p = el('p', 't'); p.append(el('b', '', 'המעבר לכאן: '), c.t); f.append(p); }
       return f;
     }));
   };
@@ -145,7 +142,7 @@ main>p{margin:8px 0 26px;color:var(--soft);max-width:62ch}
   copy('copy-title', () => D.song[lang].title);
   copy('copy-style', () => D.song[lang].style, 'style-box', 'style');
   copy('copy-exclude', () => D.song[lang].exclude, 'style-box', 'style');
-  for (const l of ['he', 'en']) $('lang-' + l).addEventListener('click', () => { lang = l; try { localStorage.setItem('song-lang', l); } catch {} draw(); });
+  for (const l of ['he', 'en']) $('lang-' + l).addEventListener('click', () => { lang = l; try { localStorage.setItem('song-lang-2', l); } catch {} draw(); });
   draw();
 }
 </script>

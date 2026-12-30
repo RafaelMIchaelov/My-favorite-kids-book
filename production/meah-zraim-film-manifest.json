@@ -66,6 +66,24 @@
    "kind": "video",
    "job": "4b6087a3-f38f-4008-b652-cca7ee09b8af",
    "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261229_235447_4b6087a3-f38f-4008-b652-cca7ee09b8af.mp4"
+  },
+  {
+   "name": "p10_open_three",
+   "kind": "image",
+   "job": "5a58f327-2e19-4ff6-ae9d-3f7d589805ff",
+   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/5a58f327-2e19-4ff6-ae9d-3f7d589805ff.jpg"
+  },
+  {
+   "name": "p10_t5a_grok15lite",
+   "kind": "video",
+   "job": "44bb8db6-2d12-42e9-b5e1-36513d058a02",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261230_002640_44bb8db6-2d12-42e9-b5e1-36513d058a02.mp4"
+  },
+  {
+   "name": "p10_t5b_grok15lite",
+   "kind": "video",
+   "job": "fc432927-e25e-4673-8d2b-c048aef438c9",
+   "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2yJtzigPAHPeoEiFrF20qkzVf7t/hf_20261230_002640_fc432927-e25e-4673-8d2b-c048aef438c9.mp4"
   }
  ]
 }

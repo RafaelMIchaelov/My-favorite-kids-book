@@ -50,7 +50,565 @@
   "No end picture: a transition is one clip that ends fully covered; the next scene opens from a matching spot of its own picture.",
   "Covers that work: a surface without end (wall, curtain, wave, reeds) or a thing in the picture that comes straight toward us. Covers that fail: small round things, loose garments."
  ],
- "song": "being written",
+ "song": {
+  "he": {
+   "title": "מאה זרעים",
+   "title_on_screen": "מֵאָה זְרָעִים",
+   "sub": "",
+   "sections": [
+    {
+     "tag": "[Instrumental Intro]",
+     "lines": []
+    },
+    {
+     "tag": "[Verse 1]",
+     "lines": [
+      {
+       "page": "p01",
+       "text": "הָיָה מֶלֶךְ טוֹב בְּאֶרֶץ גַּנִּים,",
+       "suno": "היה מלך טוב בְּאֶרֶץ גַּנִּים,"
+      },
+      {
+       "page": "p01",
+       "text": "אַבָּא לִנְסִיכָה, בַּת שְׁמוֹנֶה שָׁנִים.",
+       "suno": "אבא לִנְסִיכָה, בת שְׁמוֹנֶה שנים."
+      },
+      {
+       "page": "p02",
+       "text": "אָמַר: \"לַיּוֹם שֶׁתִּהְיֶה גְּדוֹלָה",
+       "suno": "אָמַר: לַיּוֹם שתהיה גדולה"
+      },
+      {
+       "page": "p02",
+       "text": "אֶמְצָא חָתָן נִפְלָא בִּשְׁבִילָהּ.\"",
+       "suno": "אֶמְצָא חתן נפלא בשבילה."
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 2]",
+     "lines": [
+      {
+       "page": "p03",
+       "text": "קָרְאוּ מִתַּחַת לְכָל חַלּוֹן:",
+       "suno": "קָרְאוּ מתחת לכל חלון:"
+      },
+      {
+       "page": "p03",
+       "text": "\"בְּנֵי שְׁמוֹנֶה עַד עֶשֶׂר, לָאַרְמוֹן!\"",
+       "suno": "בְּנֵי שְׁמוֹנֶה עד עֶשֶׂר, לארמון!"
+      },
+      {
+       "page": "p04",
+       "text": "מִכָּל פִּנָּה נִשְׁמְעוּ צְעָדִים,",
+       "suno": "מכל פינה נשמעו צעדים,"
+      },
+      {
+       "page": "p04",
+       "text": "בָּאוּ יְלָדִים, מֵאָה יְלָדִים!",
+       "suno": "בָּאוּ ילדים, מאה ילדים!"
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 3]",
+     "lines": [
+      {
+       "page": "p05",
+       "text": "מֵאָה זְרָעִים הַמֶּלֶךְ נָתַן,",
+       "suno": "מאה זרעים המלך נתן,"
+      },
+      {
+       "page": "p05",
+       "text": "לְכָל יֶלֶד זֶרַע אֶחָד קָטָן.",
+       "suno": "לכל ילד זֶרַע אחד קטן."
+      },
+      {
+       "page": "p06",
+       "text": "\"גַּדְּלוּ לִי צֶמַח כְּמוֹ שֶׁצָּרִיךְ!",
+       "suno": "גַּדְּלוּ לי צֶמַח כמו שצריך!"
+      },
+      {
+       "page": "p06",
+       "text": "שֶׁל מִי הֲכִי יָפֶה? הוּא הַנָּסִיךְ!\"",
+       "suno": "של מי הכי יָפֶה? הוא הנסיך!"
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 4]",
+     "lines": [
+      {
+       "page": "p07",
+       "text": "וְיֶלֶד אֶחָד, אֲמִתַּי שְׁמוֹ,",
+       "suno": "וילד אחד, אמיתַי שְׁמוֹ,"
+      },
+      {
+       "page": "p07",
+       "text": "שָׁתַל אֶת הַזֶּרַע בְּעַצְמוֹ.",
+       "suno": "שתל את הַזֶּרַע בעצמו."
+      },
+      {
+       "page": "p08",
+       "text": "שְׁלֹשָׁה חֳדָשִׁים כֻּלָּם הִשְׁקוּ,",
+       "suno": "שלושה חודשים כולם הִשְׁקוּ,"
+      },
+      {
+       "page": "p08",
+       "text": "שָׁרוּ לָעֲצִיצִים וְחִכּוּ.",
+       "suno": "שָׁרוּ לעציצים וחיכו."
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 5]",
+     "lines": [
+      {
+       "page": "p09",
+       "text": "אֲבָל בֶּעָצִיץ שֶׁל אֲמִתַּי",
+       "suno": "אבל בעציץ של אמיתַי"
+      },
+      {
+       "page": "p09",
+       "text": "רַק אֲדָמָה. מָתַי? מָתַי?",
+       "suno": "רק אדמה. מָתַי? מָתַי?"
+      },
+      {
+       "page": "p09",
+       "text": "הוּא לֹא וִתֵּר, וּבֹקֶר אֶחָד",
+       "suno": "הוא לא ויתר, ובוקר אחד"
+      },
+      {
+       "page": "p10",
+       "text": "הֵצִיץ עָלֶה, וְלֹא לְבַד:",
+       "suno": "הציץ עָלֶה, ולא לבד:"
+      }
+     ]
+    },
+    {
+     "tag": "[Chorus]",
+     "lines": [
+      {
+       "page": "p10",
+       "text": "עָלֶה, וְעוֹד עָלֶה, וְעוֹד עָלֶה,",
+       "suno": "עָלֶה, ועוד עָלֶה, ועוד עָלֶה,"
+      },
+      {
+       "page": "p10",
+       "text": "שְׁלֹשָׁה קְטַנִּים, וְהַלֵּב מָלֵא.",
+       "suno": "שלושה קטנים, והלב מָלֵא."
+      },
+      {
+       "page": "p10",
+       "text": "שְׁלֹשָׁה עָלִים, אֲמִתַּי שָׂמֵחַ,",
+       "suno": "שלושה עלים, אמיתַי שָׂמֵחַ,"
+      },
+      {
+       "page": "p10",
+       "text": "כִּי מַשֶּׁהוּ סוֹף סוֹף צוֹמֵחַ.",
+       "suno": "כי משהו סוף סוף צומח."
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 6]",
+     "lines": [
+      {
+       "page": "p11",
+       "text": "בָּא הַיּוֹם! וּכְמוֹ קֶשֶׁת, הֲמוֹן",
+       "suno": "בא היום! וכמו קֶשֶׁת, המון"
+      },
+      {
+       "page": "p11",
+       "text": "פִּרְחֵי עֲנָק צָעֲדוּ לָאַרְמוֹן!",
+       "suno": "פרחי ענק צָעֲדוּ לארמון!"
+      }
+     ]
+    },
+    {
+     "tag": "[Instrumental Break]",
+     "lines": []
+    },
+    {
+     "tag": "[Verse 7]",
+     "lines": [
+      {
+       "page": "p12",
+       "text": "אֲמִתַּי רָאָה פְּרָחִים גְּדוֹלִים,",
+       "suno": "אמיתַי רָאָה פרחים גדולים,"
+      },
+      {
+       "page": "p12",
+       "text": "נִשְׁאַר בַּבַּיִת עִם שְׁלֹשָׁה עָלִים.",
+       "suno": "נשאר בַּבַּיִת עִם שלושה עלים."
+      },
+      {
+       "page": "p13",
+       "text": "בָּאַרְמוֹן סָפְרוּ: תִּשְׁעִים וְתִשְׁעָה.",
+       "suno": "בארמון סָפְרוּ: תשעים ותשעה."
+      },
+      {
+       "page": "p13",
+       "text": "\"יֶלֶד אֶחָד חָסֵר לְמֵאָה!\"",
+       "suno": "ילד אחד חסר לְמֵאָה!"
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 8]",
+     "lines": [
+      {
+       "page": "p14",
+       "text": "מָצְאוּ אוֹתוֹ עָצוּב, מִתְבַּיֵּשׁ:",
+       "suno": "מָצְאוּ אותו עצוב, מתבייש:"
+      },
+      {
+       "page": "p14",
+       "text": "\"שְׁלֹשָׁה עָלִים, זֶה מַה שֶּׁיֵּשׁ.\"",
+       "suno": "שלושה עלים, זה מה שיש."
+      },
+      {
+       "page": "p15",
+       "text": "הַמֶּלֶךְ חִיֵּךְ: \"זֶה מַה שֶּׁצָּרִיךְ!",
+       "suno": "המלך חִיֵּךְ: זה מה שצריך!"
+      },
+      {
+       "page": "p15",
+       "text": "שֶׁלּוֹ הֲכִי יָפֶה! הוּא הַנָּסִיךְ!\"",
+       "suno": "שֶׁלּוֹ הכי יָפֶה! הוא הנסיך!"
+      }
+     ]
+    },
+    {
+     "tag": "[Bridge]",
+     "lines": [
+      {
+       "page": "p16",
+       "text": "\"נָתַתִּי לָכֶם זְרָעִים בְּלִי כֹּחַ,",
+       "suno": "נתתי לכם זרעים בלי כוח,"
+      },
+      {
+       "page": "p16",
+       "text": "פֶּרַח מֵהֶם לֹא יָכוֹל לִצְמֹחַ.",
+       "suno": "פֶּרַח מהם לא יכול לצמוח."
+      },
+      {
+       "page": "p17",
+       "text": "רַק אֲמִתַּי הֵבִיא מַה שֶּׁצָּמַח,",
+       "suno": "רק אמיתַי הביא מה שֶׁצָּמַח,"
+      },
+      {
+       "page": "p17",
+       "text": "בֶּאֱמֶת צָמַח! יָפֶה כָּל כָּךְ!\"",
+       "suno": "באמת צָמַח! יָפֶה כל כך!"
+      }
+     ]
+    },
+    {
+     "tag": "[Final Chorus]",
+     "lines": [
+      {
+       "page": "p17",
+       "text": "עָלֶה, וְעוֹד עָלֶה, וְעוֹד עָלֶה,",
+       "suno": "עָלֶה, ועוד עָלֶה, ועוד עָלֶה,"
+      },
+      {
+       "page": "p17",
+       "text": "שְׁלֹשָׁה קְטַנִּים, וְהַלֵּב מָלֵא.",
+       "suno": "שלושה קטנים, והלב מָלֵא."
+      },
+      {
+       "page": "p18",
+       "text": "גָּדְלוּ לְעֵץ, אֲמִתַּי שָׂמֵחַ,",
+       "suno": "גָּדְלוּ לְעֵץ, אמיתַי שָׂמֵחַ,"
+      },
+      {
+       "page": "p18",
+       "text": "כִּי מַה שֶּׁאֲמִתִּי, צוֹמֵחַ.",
+       "suno": "כי מה שאמיתִי, צומח."
+      }
+     ]
+    },
+    {
+     "tag": "[Outro]",
+     "lines": [
+      {
+       "page": "moral",
+       "text": "אוֹהֲבִים, אוֹהֲבִים אֶתְכֶם,",
+       "suno": "אוהבים, אוהבים אתכם,"
+      },
+      {
+       "page": "moral",
+       "text": "בְּדִיּוּק, בְּדִיּוּק כְּמוֹ שֶׁאַתֶּם.",
+       "suno": "בדיוק, בדיוק כמו שאתם."
+      }
+     ]
+    },
+    {
+     "tag": "[Instrumental Outro]",
+     "lines": []
+    }
+   ],
+   "style": "Sung in Hebrew with a modern Israeli accent, clear Hebrew diction, gentle Middle Eastern acoustic folk ballad, warm storytelling song for children, tender and hopeful, about 98 BPM with a slow half-time sway, nylon-string guitar and oud, soft ney flute, qanun, light frame drum, warm mature motherly female lead vocal, melodic and unhurried, sung throughout, natural room sound, sparse at first and slowly growing, soft ending",
+   "exclude": "spoken word, narration, EDM, trap, autotune, heavy drums, electric guitar"
+  },
+  "en": {
+   "title": "One Hundred Seeds",
+   "sub": "",
+   "sections": [
+    {
+     "tag": "[Instrumental Intro]",
+     "lines": []
+    },
+    {
+     "tag": "[Verse 1]",
+     "lines": [
+      {
+       "text": "There lived a princess, eight years old,",
+       "page": "p01"
+      },
+      {
+       "text": "Where sunny gardens grew.",
+       "page": "p01"
+      },
+      {
+       "text": "\"When she grows up,\" the good king said,",
+       "page": "p02"
+      },
+      {
+       "text": "\"She'll have a prince who's true.\"",
+       "page": "p02"
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 2]",
+     "lines": [
+      {
+       "text": "\"Come, boys of eight and nine and ten!\"",
+       "page": "p03"
+      },
+      {
+       "text": "They came from all the land,",
+       "page": "p04"
+      },
+      {
+       "text": "One hundred boys. The king gave each",
+       "page": "p05"
+      },
+      {
+       "text": "One seed, as small as sand.",
+       "page": "p05"
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 3]",
+     "lines": [
+      {
+       "text": "\"Whoever grows the finest plant",
+       "page": "p06"
+      },
+      {
+       "text": "Becomes the prince. So try!\"",
+       "page": "p06"
+      },
+      {
+       "text": "One little seed, one pot of clay,",
+       "page": "p07"
+      },
+      {
+       "text": "One boy named Amitai.",
+       "page": "p07"
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 4]",
+     "lines": [
+      {
+       "text": "For three months, everybody sang",
+       "page": "p08"
+      },
+      {
+       "text": "Their pots a lullaby.",
+       "page": "p08"
+      },
+      {
+       "text": "A day, a week, a month, and still",
+       "page": "p09"
+      },
+      {
+       "text": "Just earth for Amitai.",
+       "page": "p09"
+      }
+     ]
+    },
+    {
+     "tag": "[Pre-Chorus]",
+     "lines": [
+      {
+       "text": "But every morning, drop by drop,",
+       "page": "p09"
+      },
+      {
+       "text": "He watered it. He would not stop.",
+       "page": "p09"
+      }
+     ]
+    },
+    {
+     "tag": "[Chorus]",
+     "lines": [
+      {
+       "text": "One little leaf, two little leaves,",
+       "page": "p10"
+      },
+      {
+       "text": "Three little leaves, hello!",
+       "page": "p10"
+      },
+      {
+       "text": "Up through the earth, quiet and slow,",
+       "page": "p10"
+      },
+      {
+       "text": "What is true will grow and grow.",
+       "page": "p10"
+      }
+     ]
+    },
+    {
+     "tag": "[Post-Chorus]",
+     "lines": [
+      {
+       "text": "The great day came! What did they bring?",
+       "page": "p11"
+      },
+      {
+       "text": "Enormous flowers for the king!",
+       "page": "p11"
+      }
+     ]
+    },
+    {
+     "tag": "[Instrumental Break]",
+     "lines": []
+    },
+    {
+     "tag": "[Verse 5]",
+     "lines": [
+      {
+       "text": "And Amitai? Three little leaves.",
+       "page": "p12"
+      },
+      {
+       "text": "\"I'm staying home with mine.\"",
+       "page": "p12"
+      },
+      {
+       "text": "The wise men said, \"We're missing one!",
+       "page": "p13"
+      },
+      {
+       "text": "We counted ninety-nine!\"",
+       "page": "p13"
+      }
+     ]
+    },
+    {
+     "tag": "[Verse 6]",
+     "lines": [
+      {
+       "text": "They found him. \"I have only leaves,\"",
+       "page": "p14"
+      },
+      {
+       "text": "He sighed, and hung his head.",
+       "page": "p14"
+      },
+      {
+       "text": "The king smiled. \"Here's the finest plant!",
+       "page": "p15"
+      },
+      {
+       "text": "Here is the prince!\" he said.",
+       "page": "p15"
+      }
+     ]
+    },
+    {
+     "tag": "[Bridge]",
+     "lines": [
+      {
+       "text": "\"I gave one hundred seeds so weak",
+       "page": "p16"
+      },
+      {
+       "text": "No flower could come through.",
+       "page": "p16"
+      },
+      {
+       "text": "Just one boy brought what truly grew,",
+       "page": "p17"
+      },
+      {
+       "text": "And Amitai means 'true.'\"",
+       "page": "p17"
+      }
+     ]
+    },
+    {
+     "tag": "[Final Chorus]",
+     "lines": [
+      {
+       "text": "One little leaf, two little leaves,",
+       "page": "p17"
+      },
+      {
+       "text": "Three little leaves, hello!",
+       "page": "p17"
+      },
+      {
+       "text": "Up to the sky, quiet and slow,",
+       "page": "p18"
+      },
+      {
+       "text": "What is true will grow and grow.",
+       "page": "p18"
+      }
+     ]
+    },
+    {
+     "tag": "[Outro]",
+     "lines": [
+      {
+       "text": "Three little leaves became a tree,",
+       "page": "p18"
+      },
+      {
+       "text": "And Amitai grew tall.",
+       "page": "p18"
+      },
+      {
+       "text": "And you are loved, just as you are,",
+       "page": "moral"
+      },
+      {
+       "text": "Three little leaves and all.",
+       "page": "moral"
+      }
+     ]
+    },
+    {
+     "tag": "[Instrumental Outro]",
+     "lines": []
+    }
+   ],
+   "style": "Sung in English, clear diction, gentle Middle Eastern acoustic folk ballad, warm storytelling song for children, tender and hopeful, about 98 BPM with a slow half-time sway, nylon-string guitar and oud, soft ney flute, qanun, light frame drum, warm mature motherly female lead vocal, melodic and unhurried, sung throughout, natural room sound, sparse at first and slowly growing, soft ending",
+   "exclude": "spoken word, narration, EDM, trap, autotune, heavy drums, electric guitar"
+  }
+ },
  "transitions": {
   "items": [
    {

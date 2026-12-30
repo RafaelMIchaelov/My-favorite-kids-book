@@ -34,7 +34,7 @@ for g in seg:
         if c.split('=', 1)[0] == g['id'] and not any(x.get('clip') and x['id'] == g['id'] for x in pages): q['clip'] = os.path.abspath(c.split('=', 1)[1])   # the first time only
     if t: q['enter'] = {'direction': t['direction'], 'spot': [t['landing']['x'], t['landing']['y'], t['landing']['w']], **({'origin': t['origin']} if t.get('origin') else {})}
     pages.append(q)
-labels = [{'id': 'title', 'kind': 'title', 'dir': 'rtl' if a.lang == 'he' else 'ltr', 'text': song['title'], 'sub': song.get('sub', ''), 'style': 'left:0;right:0;top:0;bottom:370px'}] if a.labels else []
+labels = [{'id': 'title', 'kind': 'title', 'dir': 'rtl' if a.lang == 'he' else 'ltr', 'text': song.get('title_on_screen') or song['title'], 'sub': song.get('sub', ''), 'style': 'left:0;right:0;top:0;bottom:370px'}] if a.labels else []
 if a.labels: labels += [{'id': f'l{i:02d}', 'text': l['text'], 'dir': 'rtl' if a.lang == 'he' else 'ltr'} for i, l in enumerate(lines)]
 json.dump(labels, open(a.out + '/labels.json', 'w'), ensure_ascii=False)
 if labels: subprocess.run(['node', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'labels.js'), a.out + '/labels.json', a.out + '/labels'], check=True)

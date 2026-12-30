@@ -7,8 +7,8 @@ from PIL import Image
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')); OUT = sys.argv[1]; os.makedirs(OUT + '/img', exist_ok=True)
 plan = json.load(open(sys.argv[2] if len(sys.argv) > 2 else ROOT + '/production/meah-zraim-film.json')); FR = json.load(open(ROOT + '/production/film/meah-zraim-framing.json'))
 SONG, TR = plan['song'], {t['to']: t for t in plan['transitions']['items']}
-WIN = {'cover': [600, 700, 1200], 'p01': [600, 480, 1060], 'p03': [600, 400, 1200], 'p04': [600, 1000, 1200], 'p07': [560, 600, 900], 'p08': [600, 800, 1200], 'p09': [600, 985, 1200], 'p11': [600, 900, 1200],
-       'p12': [700, 395, 1400], 'p14': [730, 484, 1460], 'p17': [600, 690, 1200], 'p18': [600, 620, 1200]}
+WIN = {'cover': [600, 700, 1200], 'p01': [600, 480, 1060], 'p02': [600, 338, 1200], 'p03': [600, 400, 1200], 'p04': [600, 1000, 1200], 'p06': [600, 338, 1200], 'p07': [600, 400, 1200], 'p08': [600, 800, 1200], 'p09': [600, 985, 1200], 'p11': [600, 900, 1200],
+       'p12': [700, 395, 1400], 'p13': [600, 338, 1200], 'p14': [730, 484, 1460], 'p16': [600, 345, 1200], 'p17': [600, 530, 1200], 'p18': [600, 620, 1200]}
 IDS = ['cover'] + [f'p{i:02d}' for i in range(1, 19)]
 for k in IDS:
     f = FR[k]; im = Image.open(f"{ROOT}/{f['picture']}").convert('RGB')

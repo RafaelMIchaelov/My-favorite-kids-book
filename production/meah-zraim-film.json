@@ -1,6 +1,177 @@
 {
  "id": "meah-zraim-film",
  "goal": "The book מאה זרעים as a sung, animated film for YouTube, 16:9. One song tells the whole story, so there is no narrator. Between the scenes: painted transitions in the language of the book.",
+ "film": {
+  "status": "The picture is finished: 19 scenes and 18 transitions, 4:14, 1080p, silent. It waits for the song.",
+  "file": "assets/film/meah-zraim/clips/meah-zraim-film-silent.mp4",
+  "model": "Seedance 2.0 Mini, 720p, 24 fps, 1 credit per second, sound off. It replaces Grok in everything below.",
+  "method": [
+   "A wide picture for every page.",
+   "A scene clip that starts from the picture.",
+   "A 4 s transition from the real last frame of the scene to the picture of the next scene.",
+   "production/film/join.py joins them and lays the book's border strips, perfectly still, at the top and the bottom of the whole film."
+  ],
+  "credits": {
+   "pictures": 76,
+   "scenes": 188,
+   "transitions": 72,
+   "seven transitions again, two takes each": 56,
+   "total": 392
+  },
+  "scenes": [
+   {
+    "page": "cover",
+    "starts_at": 0,
+    "seconds": 9,
+    "picture_job": "8ef6bd22-bbed-481f-9214-250e419f7ed6",
+    "clip_job": "45746a53-d558-4bb4-aef1-6a71f83a8f86"
+   },
+   {
+    "page": "p01",
+    "starts_at": 12.58,
+    "seconds": 12,
+    "picture_job": "38d3aa06-6c69-462d-a5f2-cf1fabe67c1a",
+    "clip_job": "b853957b-d432-47b3-96e1-e8620ae5a2ae",
+    "transition_into_it_job": "9eb0a7e2-2b38-43f2-9650-26da6c3f874d"
+   },
+   {
+    "page": "p02",
+    "starts_at": 28.17,
+    "seconds": 10,
+    "picture_job": "167d7839-679e-4230-821d-53ca69b5ac11",
+    "clip_job": "595e8350-de8b-4e05-98ff-61c367988773",
+    "transition_into_it_job": "09ff52c0-da9b-41c0-b47b-30c2f46ee9d2"
+   },
+   {
+    "page": "p03",
+    "starts_at": 41.75,
+    "seconds": 10,
+    "picture_job": "42f59321-c3ec-4f5d-9a4c-5112f79331dc",
+    "clip_job": "69eb0302-6f14-4669-9094-82284ebb4645",
+    "transition_into_it_job": "02f18957-c687-4456-94cb-6bcd96d435e1"
+   },
+   {
+    "page": "p04",
+    "starts_at": 55.33,
+    "seconds": 7,
+    "picture_job": "9a2ee252-5f83-4cd8-87fe-d21998a0e093",
+    "clip_job": "b1e83ae9-a623-4be1-b716-e34225c131b1",
+    "transition_into_it_job": "e04f3c6c-d028-4093-8513-24d98d472b50"
+   },
+   {
+    "page": "p05",
+    "starts_at": 65.92,
+    "seconds": 9,
+    "picture_job": "37c6701c-d110-4e9e-8877-8bc209b4e91b",
+    "clip_job": "631207fd-e88d-4ad2-8871-cf049d58d184",
+    "transition_into_it_job": "1f7e8b66-d149-4c98-94d2-27d6e619c00c"
+   },
+   {
+    "page": "p06",
+    "starts_at": 78.5,
+    "seconds": 9,
+    "picture_job": "007ca6d5-fe8d-4246-9c7c-c5df736b61a6",
+    "clip_job": "f9550e3a-d83c-437c-a74c-1a9ed6e61247",
+    "transition_into_it_job": "6f4100ad-8925-4b5a-9c4b-e8b8c6909014"
+   },
+   {
+    "page": "p07",
+    "starts_at": 91.08,
+    "seconds": 10,
+    "picture_job": "27403d0c-c480-4367-a92b-7e7fe2ffb607",
+    "clip_job": "59755759-0c7c-45a5-b8e1-313827fa9f78",
+    "transition_into_it_job": "37defe99-42f1-4992-a128-bda4b17e6807"
+   },
+   {
+    "page": "p08",
+    "starts_at": 104.67,
+    "seconds": 8,
+    "picture_job": "fa32e617-4312-4e31-ac80-253a3323344c",
+    "clip_job": "683f5f20-c6ca-493b-ab84-296b7b00a372",
+    "transition_into_it_job": "3cae0767-4a42-4e77-b836-3fab10e4bcce"
+   },
+   {
+    "page": "p09",
+    "starts_at": 116.25,
+    "seconds": 12,
+    "picture_job": "c63cacc7-7bae-4b14-bce3-f0ca39229ac7",
+    "clip_job": "229848ed-79eb-4b2f-9226-2bbd3081c1ae",
+    "transition_into_it_job": "f696f526-fb91-440d-b3fc-2eb7fe57f975"
+   },
+   {
+    "page": "p10",
+    "starts_at": 131.83,
+    "seconds": 8,
+    "picture_job": "14c44d83-7d2b-4d85-af9f-905e4642ecbf",
+    "clip_job": "4c994259-d229-4b67-a1f2-6cdd97d6d2c5",
+    "transition_into_it_job": "c9713abf-03c3-40b4-979b-d4763b237518"
+   },
+   {
+    "page": "p11",
+    "starts_at": 143.42,
+    "seconds": 10,
+    "picture_job": "9d993878-9496-4685-b28b-b65afd6b4b19",
+    "clip_job": "60b03ec7-049f-48f6-acee-aa6a8a2ac7c0",
+    "transition_into_it_job": "614ecff2-b9fb-47ff-9c5f-893a2380cb30"
+   },
+   {
+    "page": "p12",
+    "starts_at": 157.0,
+    "seconds": 10,
+    "picture_job": "4d5e9156-a858-4132-bd8d-4d2da687bd4a",
+    "clip_job": "14ef785d-bc10-41dc-9e18-90d32ba92894",
+    "transition_into_it_job": "28e6fa85-0ab6-4f1a-a2dd-3ce0fef88595"
+   },
+   {
+    "page": "p13",
+    "starts_at": 170.58,
+    "seconds": 10,
+    "picture_job": "dba35ce8-d7c6-4a6a-b630-39b3a0283272",
+    "clip_job": "9fb105c7-d0e9-4782-bad8-884a61940ef8",
+    "transition_into_it_job": "d6410fee-285b-474e-bcff-86eefed5f1c1"
+   },
+   {
+    "page": "p14",
+    "starts_at": 184.17,
+    "seconds": 11,
+    "picture_job": "af390bcd-fa29-41d1-844a-6a7634517b62",
+    "clip_job": "f004b249-0cee-4734-b7d7-b761163c2bd3",
+    "transition_into_it_job": "ee54a252-3e04-4913-8262-14468cddb709"
+   },
+   {
+    "page": "p15",
+    "starts_at": 198.75,
+    "seconds": 11,
+    "picture_job": "7b93bd9a-65ff-40d8-91f1-a188fbbfa5ea",
+    "clip_job": "ee565862-2ecf-463e-a274-2a9af8e34d04",
+    "transition_into_it_job": "e8917dd1-8cfb-4886-898d-61c288fe03d3"
+   },
+   {
+    "page": "p16",
+    "starts_at": 213.33,
+    "seconds": 12,
+    "picture_job": "9441ecd6-6df0-4123-92e0-a6ad53db4f52",
+    "clip_job": "403c4995-4c0e-488e-97e1-bfb28ae0dedb",
+    "transition_into_it_job": "4217b52c-abc7-471b-aab0-1ee1061bf748"
+   },
+   {
+    "page": "p17",
+    "starts_at": 228.92,
+    "seconds": 9,
+    "picture_job": "1276089d-68d6-48e9-9285-c132be2bb7d1",
+    "clip_job": "718b23a1-6746-4d9d-874a-8519d53b0265",
+    "transition_into_it_job": "900cb74d-fd2b-4ca3-a247-b23323b43e52"
+   },
+   {
+    "page": "p18",
+    "starts_at": 241.5,
+    "seconds": 11,
+    "picture_job": "937bce22-d093-42f5-85ac-9c8c6e884d23",
+    "clip_job": "54ad5d73-56e0-448d-891a-a71dfff1798d",
+    "transition_into_it_job": "56c324b9-8f26-4b90-a102-f8e2ba4c77ae"
+   }
+  ]
+ },
  "decisions": [
   "Pictures move with Grok Imagine Video 1.5 Lite (chosen by the author, also for its light background sounds).",
   "No narrator: the story is sung. The song is made in Suno, in the style of the author's own song התוף של מרים.",

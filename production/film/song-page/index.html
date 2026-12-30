@@ -42,6 +42,7 @@ bdi{unicode-bidi:isolate}
 ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
 ol>li{padding:13px 0;border-top:1px solid var(--deep-line);display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
 ol>li>span{flex:1 1 230px;max-width:46ch}
+ol b{font-weight:600}
 .copy{flex:none;min-height:46px;padding:0 20px;border:0;border-radius:12px;background:var(--btn);color:var(--btn-ink);font-weight:600}
 .copy.quiet{background:none;color:var(--on-deep);border:1px solid var(--on-deep-soft)}
 details{border-top:1px solid var(--deep-line)}
@@ -88,10 +89,11 @@ main>p{margin:8px 0 26px;color:var(--soft);max-width:62ch}
       <button type="button" id="lang-he" aria-pressed="true">עברית</button><button type="button" id="lang-en" aria-pressed="false" lang="en">English</button>
     </div>
     <ol>
-      <li><span>פותחים את השיר "התוף של מרים", לוחצים על <bdi>⋯</bdi>, אחר כך <bdi>Remix</bdi> ואז <bdi>Reuse Prompt</bdi>. כך נכנס אותו סגנון בדיוק.</span></li>
+      <li><span>פותחים את השיר "התוף של מרים" ולוחצים על <bdi>⋯</bdi>. שם בוחרים <b><bdi>Remix</bdi></b> (רמיקס), ואז <b><bdi>Reuse prompt</bdi></b> (השתמש שוב בפרומפט). כך נכנס אותו סגנון בדיוק.</span></li>
       <li><span>מוחקים את המילים הישנות ומדביקים את החדשות.</span><button type="button" class="copy" id="copy-lyrics">העתקת המילים</button></li>
       <li><span>מחליפים את שם השיר.</span><button type="button" class="copy" id="copy-title">העתקת השם</button></li>
-      <li><span>בוחרים <bdi>v6.1</bdi> ולוחצים <bdi>Create</bdi>. שתי גרסאות עולות 10 קרדיטים של <bdi>Suno</bdi>.</span></li>
+      <li><span>בוחרים <bdi>v6.1</bdi> ולוחצים <b><bdi>Create</bdi></b> (צור). שתי גרסאות עולות 10 קרדיטים של <bdi>Suno</bdi>.</span></li>
+      <li><span>את הגרסה שאוהבים מורידים, ושולחים לבינה את הקובץ. השירה תקבע כמה זמן נשארים בכל ציור.</span></li>
     </ol>
     <div>
       <details id="all-words"><summary><span>כל המילים, כמו שהן נכנסות ל-<bdi>Suno</bdi></span></summary><pre id="lyrics" tabindex="0"></pre></details>

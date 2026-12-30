@@ -51,7 +51,327 @@
   "Covers that work: a surface without end (wall, curtain, wave, reeds) or a thing in the picture that comes straight toward us. Covers that fail: small round things, loose garments."
  ],
  "song": "being written",
- "transitions": "being written",
+ "transitions": {
+  "items": [
+   {
+    "from": "cover",
+    "to": "p01",
+    "cover": "A wide wall of deep-blue tiles with gold lines and small red flowers, like the tiled step under the boy's feet, rises in front of us: it is the wall of the royal garden, and behind it the story begins.",
+    "prompt": "A curly-haired boy stands in a palace garden, holding a small clay pot with one little plant. He stays in his place and only blinks; pot and plant stay exactly as painted; camera and light stay still. At once, close to us and in front of everything, a wide, flat wall of painted tiles rises from the bottom edge: deep blue, fine gold lines, small red flowers, a straight gold top edge. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: a small fountain, faintly clinking tiles. No speech, no music.",
+    "direction": "from below",
+    "landing": {
+     "x": 421,
+     "y": 1104,
+     "w": 312
+    },
+    "landing_why": "The skirt of the king's robe: deep blue with one band of gold flowers and nothing else in the window (checked with a crop, about 87 percent blue). The wall comes up from below, and the pull-back goes on upward along the robe to the king's face and the princess.",
+    "risk": "The top edge of the wall crosses the small plant for two or three frames when the covering takes one second: check these frames one by one for exactly three leaves. If the plant changes there, keep the still cover picture above the straight edge and use the clip only below it. The boy stands on a tiled step, so the model could lift him together with the tiles; then a new clip is needed. The gold lines must not look like letters.",
+    "plan_b": "A blank sheet of thick cream paper slides in from the right like a turned book page, and p01 then starts on its empty cream paving at x 590, y 1510, width 300.",
+    "he": "קיר של אריחים כחולים עולה מלמטה, והופך לגלימה של המלך."
+   },
+   {
+    "from": "p01",
+    "to": "p02",
+    "cover": "A thick pomegranate hedge from the king's own garden slides past close to us, as if we walk on with the king and the princess and come out at evening on their balcony.",
+    "prompt": "An old king in a blue robe and a girl in a rose dress stand side by side in a palace garden. Both stay in place and only blink; camera and light stay still. At once, close to us and in front of everything, a tall, closed hedge slides in from the left and on past the right edge: dark-green foliage overlapping like roof tiles, without gaps, big red pomegranates, small red blossoms. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: rustling branches. No speech, no music.",
+    "direction": "from left",
+    "landing": {
+     "x": 80,
+     "y": 772,
+     "w": 160
+    },
+    "landing_why": "The pomegranate bush in the lower left corner: one big pomegranate and the same dark green, with only small patches of cream wall between (about 15 percent). The bush stays at the left edge while the pull-back opens on the king, the princess and the sunset.",
+    "risk": "Gaps between the branches can let the old picture show through, as in row 7, where a face stays visible behind the ears of wheat. The prompt now asks for foliage that lies like roof tiles, because the green wall in row 9 looks like that and has no gaps. Check the last second for faces or robes behind the green, and start the dissolve at the densest frame.",
+    "plan_b": "A wide, heavy rose-red curtain with a gold edge, in the cloth of the princess's dress, slides in from the left, and p02 then starts on her dress at x 600, y 715, width 180.",
+    "he": "משוכת רימונים עבה עוברת מולנו, ומאחוריה כבר שקיעה."
+   },
+   {
+    "from": "p02",
+    "to": "p03",
+    "cover": "One wide deep-red festive cloth with a gold edge comes down from above like a royal banner, because the king now sends his call out into the land.",
+    "prompt": "On a palace balcony at sunset stand an old king in a blue robe and a girl in a rose dress. Both stay in place and only blink; camera and light stay still. At once, close to us and in front of everything, one wide festive cloth comes down from above and on past the bottom edge, hanging straight and flat: plain deep red with a thin gold edge. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: heavy cloth unrolling, a light breeze. No speech, no music.",
+    "direction": "from above",
+    "landing": {
+     "x": 1144,
+     "y": 62,
+     "w": 110
+    },
+    "landing_why": "The red banner at the upper right: deep red with a golden pomegranate and a gold edge, almost nothing else in the window. The cloth becomes this banner, and in the pull-back we first see the herald with his trumpet beside it, then the whole land.",
+    "risk": "The window is only 110 pixels wide, so the start is soft: let the dissolve run for about half a second while the pull-back already moves. If it is still too soft, use the red wall panel at the lower left, x 165, y 1556, width 170. The cloth may stop above the bottom edge or get a patterned hem as in row 2; only plain cloth is good.",
+    "plan_b": "The deep-blue evening sky with a few small gold stars slides down from above like a smooth sheet of paint, and p03 then starts on its own sky at x 450, y 69, width 240.",
+    "he": "בד אדום וחגיגי יורד מלמעלה, והופך לדגל שמעל הכרוז."
+   },
+   {
+    "from": "p03",
+    "to": "p04",
+    "cover": "The palace wall of cream stone and turquoise tiles slides in from the side where the palace stands, because the boys have heard the call and now arrive there.",
+    "prompt": "Boys in coloured tunics are on a garden path beside wide stone steps. Everyone stays in place; camera and light stay still. At once, close to us and in front of everything, a long, unbroken palace wall slides in from the right and on past the left edge, seen flat from the front: rows of pale cream stone and bands of turquoise tiles with small gold flowers. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: light footsteps, a soft breeze. No speech, no music.",
+    "direction": "from right",
+    "landing": {
+     "x": 565,
+     "y": 890,
+     "w": 310
+    },
+    "landing_why": "The steps in the middle of the picture: the same rows of cream stone and turquoise tiles with gold flowers, and no child's head in the window. The pull-back goes almost straight back to the whole crowd.",
+    "risk": "The tiles can get letter-like lines or star signs, or the model adds an arch or a door to the wall: accept only plain bands with simple flowers. The boys are painted running, so they may take a few steps before the wall passes; that does no harm. I left the herald and his trumpet out of the prompt, because the closer last view of the trial cut does not show him.",
+    "plan_b": "A smooth wall of cream palace stone without any tiles slides in from the right, with the same landing spot.",
+    "he": "קיר של אבן ואריחי טורקיז עובר, והופך למדרגות הארמון."
+   },
+   {
+    "from": "p04",
+    "to": "p05",
+    "cover": "A heavy curtain in the deep blue and gold of the king's robe closes the big gathering, and from the same cloth we come close to the king as he bends down to give.",
+    "prompt": "On a palace terrace stand an old king in a blue robe, a girl in a rose dress and two old men in turbans. Everyone stays in place and only blinks; camera and light stay still. At once, close to us and in front of everything, a wide, heavy curtain slides in from the left and on past the right edge, hanging straight: deep-blue cloth with bands of gold flowers, like the king's robe. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: softly rustling cloth. No speech, no music.",
+    "direction": "from left",
+    "landing": {
+     "x": 118,
+     "y": 460,
+     "w": 236
+    },
+    "landing_why": "The king's sleeve at the left edge: deep blue with the gold flower band and nothing else, a large window, so it stays fairly sharp. In the pull-back the robe moves back to the left, the side the curtain came from.",
+    "risk": "Loose cloth can fly about and turn transparent, as in row 6, or the model hangs the curtain far back in the arch instead of close to us. I took the boys out of the prompt: the closer last view of the trial cut shows none, and the model would paint new ones.",
+    "plan_b": "One dense, dark-green wall of cypress trees slides in from the left, and p05 then starts on its own cypresses at x 780, y 90, width 150 (y 120 in the newer crop).",
+    "shifted": true,
+    "he": "וילון כחול וזהב נסגר, והופך לשרוול של המלך."
+   },
+   {
+    "from": "p05",
+    "to": "p06",
+    "cover": "After the one tiny seed we see all the hundred seeds together: they rise like a warm brown bank and fill the picture, because every boy in the crowd gets one.",
+    "prompt": "An old king in a blue robe bends down to a small boy with an open hand; more boys wait behind him. Everyone stays in place and only blinks; camera and light stay still. At once, close to us and in front of everything, a thick, closed layer of small, drop-shaped, dark-brown seeds rises from the bottom edge, as wide as the picture, seed beside seed, without gaps, like coarse sand. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: softly rustling seeds. No speech, no music.",
+    "direction": "from below",
+    "landing": {
+     "x": 610,
+     "y": 1088,
+     "w": 120
+    },
+    "landing_why": "The dark-brown curls of a boy in the crowd, seen from behind: round and brown like the seeds, and no face at all. The pull-back then shows the raised fists, most of them with a small seed inside; the king follows in the next view. The old spot on Amitai's curls showed his forehead and an eyebrow.",
+    "risk": "The model has to invent the many seeds, and there was nothing like them in the test clips: it may paint real-looking beans or pebbles, or leave gaps along the upper edge. Use only the part where the picture is completely closed. The window is small, so give this dissolve about half a second.",
+    "plan_b": "A plain, smooth wall of cream palace stone rises from below, and p06 then starts on its stone steps with Amitai's small fist that holds a seed, at x 447, y 775, width 150.",
+    "he": "כל הזרעים, כל המאה, עולים יחד וממלאים את התמונה."
+   },
+   {
+    "from": "p06",
+    "to": "p07",
+    "cover": "The rough clay wall of Amitai's small house slides in from the right, because now his seed leaves the palace and goes home with him.",
+    "prompt": "An old king in a blue robe and a girl in a rose dress stand before a palace, white doves in the air. Everyone stays in place and only blinks; camera and light stay still. At once, close to us and in front of everything, a long, unbroken wall of plain, rough, orange-brown clay slides in from the right and on past the left edge, seen flat from the front, evenly lit. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: soft wing beats, a light breeze. No speech, no music.",
+    "direction": "from right",
+    "landing": {
+     "x": 812,
+     "y": 388,
+     "w": 222
+    },
+    "landing_why": "The clay wall of his own yard: 99 percent of the window is the same warm orange-brown clay, with one small gold dot. The pull-back shows his face, his hands and the pot with bare earth.",
+    "risk": "Low. Watch for an invented door or window and for cracks that look like letters. The start picture may be the whole page or the closer view of the king and the princess; the prompt names only what both show, so that the model does not paint new boys.",
+    "plan_b": "A plain cream-white cloth with a thin gold edge is drawn across from the right, and p07 then starts on the boy's cream shirt at x 386, y 407, width 144.",
+    "he": "קיר החימר של הבית של אמיתי עובר מולנו."
+   },
+   {
+    "from": "p07",
+    "to": "p08",
+    "cover": "Calm, light-blue painted water rises and fills the picture: Amitai waters his pot, and in the next picture the whole kingdom is watering too.",
+    "prompt": "A boy in white kneels at a clay pot of bare brown earth, a clay jug beside it. He stays in his place; the pot stays exactly as painted; camera and light stay still. At once, close to us and in front of everything, calm painted water rises from the bottom edge, as wide as the picture, hiding the pot first: solid light blue with a few thin white lines, like broad brush strokes. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: softly running water. No speech, no music.",
+    "direction": "from below",
+    "landing": {
+     "x": 846,
+     "y": 318,
+     "w": 150
+    },
+    "landing_why": "The blue lake with the small white sailing boat: the largest open water in the picture, a little more than half of the window, with the same thin white lines. I moved the window a little, so that fewer bridge pillars are in it. The pull-back opens on the bridge, the town and the boy who waters on his roof.",
+    "risk": "Water, earth and a pot together tempt the model to put something green into the pot. From below the water hides the pot first; if anything green shows there, throw the clip away. It must stay calm, no high wave and nothing like a flood. A little white foam is fine, see-through water is not.",
+    "plan_b": "One broad, even stroke of light-blue paint with thin white lines slides in from the left, with the same landing spot.",
+    "he": "מים כחולים ורגועים עולים, והופכים לאגם של הממלכה."
+   },
+   {
+    "from": "p08",
+    "to": "p09",
+    "cover": "A dark-blue sheet with a few tiny gold dots comes down over the town like the night, because now a day, a week and a month go by.",
+    "prompt": "Boys look after their plant pots on sunny roofs and balconies of a cream-coloured town. They stay in place and only blink; the camera stays still, the daylight does not change. At once, close to us and in front of everything, a wide, smooth sheet of plain dark-blue paint with a few tiny flat gold dots and a straight lower edge comes down from above and on past the bottom edge. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain, no glow. Sound: one quiet cricket. No speech, no music.",
+    "direction": "from above",
+    "landing": {
+     "x": 455,
+     "y": 346,
+     "w": 184
+    },
+    "landing_why": "The rain picture in the painted band: golden drops on the same dark blue, so the gold dots turn into raindrops. The pull-back shows sun, rain, moon and sun in a row, which tells that time passes. Not the moon picture: enlarged, a crescent with a star beside it looks like a religious sign.",
+    "risk": "The sheet may stop above the bottom edge, or get a patterned hem and glowing sparks as in row 2. I do not use the word night in the prompt, because then the model could darken the town or paint a moon.",
+    "plan_b": "One broad, even stroke of plain dark-blue paint with a few gold dots is drawn across from the right, with the same landing spot.",
+    "he": "צבע כחול כהה עם נקודות זהב יורד על העיר כמו לילה, והנקודות הופכות לטיפות גשם."
+   },
+   {
+    "from": "p09",
+    "to": "p10",
+    "cover": "Amitai's own clay pot comes toward us until its clay fills the picture: for a whole month there is only bare earth in it, and then we see his pot again, now with three small leaves.",
+    "prompt": "A clay pot with a painted blue band, full of bare brown earth, stands on pale stone; beside it sits a boy in white. At once the pot comes straight toward us, calmly, larger and larger; its rim and earth slip out of the picture at the top, until we see only its round clay side, plain orange-brown with the blue band. By the middle of the clip this clay covers the whole picture, all four corners, solid and opaque, until the last frame. Only the pot moves; boy, camera and light stay still. Flat matte gouache with paper grain. Sound: a soft breath of wind. No speech, no music.",
+    "direction": "toward us",
+    "landing": {
+     "x": 1117,
+     "y": 672,
+     "w": 240
+    },
+    "landing_why": "The pot in p10: the same orange clay and blue band, and all three small leaves whole from the first frame to the last; no face in the window.",
+    "risk": "Start with the whole pot in the picture and without the painted bands: in p09 the view x 640, y 1180, width 880. There the pot is 22 percent of the width, about as large as the basket in row 8, which worked. The last view of the trial cut (x 600, y 985, width 1200) cuts the pot at the bottom. If anything green or a sparkle shows on the earth, throw the clip away. Take the enlarged start of p10 from the painting, not from the finished clip, which has less than half as many pixels there; the clip can take over after the pull-back.",
+    "plan_b": "Soft dark-brown earth rises from below like the sand in row 4 and hides the pot first, with the same landing spot and a slightly longer dissolve.",
+    "origin": [
+     684,
+     545
+    ],
+    "he": "העציץ עצמו מתקרב אלינו עד שרואים רק חימר, ואז מתגלים שלושת העלים."
+   },
+   {
+    "from": "p10",
+    "to": "p11",
+    "cover": "A closed wall of huge red petals with gold rims comes in from the left, the side from which the parade marches: the giant flowers of the other boys hide his tiny plant.",
+    "prompt": "A boy in white kneels beside a clay pot with one small green plant. He stays in place and only blinks; pot and plant stay exactly as painted; camera and light stay still. At once, close to us and in front of everything, a closed wall of huge deep-red petals with gold rims slides in from the left and on past the right edge, each petal wider than the boy, overlapping like roof tiles. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: a silky rustle. No speech, no music.",
+    "direction": "from left",
+    "landing": {
+     "x": 98,
+     "y": 858,
+     "w": 180
+    },
+    "landing_why": "The heart of the big red rose: nothing but red petals with light rims from edge to edge. The pull-back adds lotus, sunflower and iris and the boys who carry them. The rose touches the left edge of the file, so the widened side must finish it cleanly.",
+    "risk": "The edge passes the plant in about three frames when the covering is played in one second: check these frames one by one, or cut them out. In the real last picture of the finished p10 clip the way across the three leaves is equally long from the side and from above, so I chose the side that fits the parade. If the petals have gaps, or the plant starts to bloom, a new clip is needed. Start the clip from the last used frame of the finished p10 clip (5.9 s). The older picture p11_wide.jpg has a large dome with towers that looks like a mosque: the pull-back must not end on it.",
+    "plan_b": "One plain deep-red festival cloth without any sign slides in from the left, with the same landing spot.",
+    "he": "עלי כותרת אדומים וענקיים נכנסים מהצד, והופכים לפרח הראשון בתהלוכה."
+   },
+   {
+    "from": "p11",
+    "to": "p12",
+    "cover": "The blue wooden boards of Amitai's house door close in front of the parade: first the palace gate disappears, then the boys, because he stays at home.",
+    "prompt": "Boys with drums, banners and huge flowers stand before a blue and gold palace gate. They stay in place and only blink; camera and light stay still. At once, close to us and in front of everything, a flat, unbroken wall of upright deep-blue wooden boards slides in from the right and on past the left edge, seen flat from the front, thin gold lines between the boards. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: a soft wooden creak. No speech, no music.",
+    "direction": "from right",
+    "landing": {
+     "x": 825,
+     "y": 70,
+     "w": 232
+    },
+    "landing_why": "The top of the same blue door: dark-blue boards with a gold line. The pull-back opens to both sides: his sad face in the dark room on the left, the bright street with the flowers on the right, and then the pot with its three small leaves.",
+    "risk": "While the picture pulls back, its lower edge crosses the plant for about three frames. If that disturbs, start at x 683, y 640, width 530: there the door and the whole plant are visible from the first frame, but with much less blue. The prompt says boards and not door, because a door may get a frame or swing open and look 3D. If a thin strip stays open at the left edge, as at the end of row 11, enlarge the end of the clip by about 5 percent.",
+    "plan_b": "A plain dark-blue door curtain without hem or pattern slides in from the right, with the same landing spot.",
+    "he": "קרשים כחולים, כמו הדלת של הבית, נסגרים מול התהלוכה."
+   },
+   {
+    "from": "p12",
+    "to": "p13",
+    "cover": "One huge sheet of blank cream paper slides over the dim room and the street: it is the scroll on which the wise men count the boys, and Amitai disappears behind it first, because he is the one who will be missing.",
+    "prompt": "A curly-haired boy in a dim room holds a small clay pot; outside stand boys with huge flowers. Everyone stays in place and only blinks; the pot stays exactly as painted; camera and light stay still. At once, close to us and in front of everything, one huge, flat sheet of blank cream paper, taller than the picture, slides in from the left and on past the right edge, its front edge straight. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: softly rustling paper. No speech, no music.",
+    "direction": "from left",
+    "landing": {
+     "x": 732,
+     "y": 472,
+     "w": 140
+    },
+    "landing_why": "The open scroll just right of the king's hand: about 60 percent of the window is the same cream paper, the rest is mostly the blue robe behind it. The pull-back shows the king's hand, then the king and the two old men.",
+    "risk": "The edge reaches the pot early; check the two frames in which the small plant is half hidden. The paper must stay empty: if marks appear on it, a new clip is needed. I took the rolled part out, because a roll is round and can stay standing in the picture like the drum in row 1. The window is small, so take the start from the painting, not from the clip.",
+    "plan_b": "A plain cream-white cloth with a straight edge slides in from the left, with the same landing spot.",
+    "he": "גיליון ריק וגדול מכסה את אמיתי, והופך למגילה שהחכמים מחזיקים."
+   },
+   {
+    "from": "p13",
+    "to": "p14",
+    "cover": "A long street wall of honey-coloured stone glides past, as if we walk through the streets with the king's men to look for the missing boy.",
+    "prompt": "An old king in a blue robe stands between two old men in turbans who hold a long blank scroll. Everyone stays in place and only blinks; camera and light stay still. At once, close to us and in front of everything, a long, unbroken street wall of big honey-coloured stone blocks slides in from the right and on past the left edge, seen flat from the front, evenly lit. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: light footsteps, a soft breeze. No speech, no music.",
+    "direction": "from right",
+    "landing": {
+     "x": 402,
+     "y": 49,
+     "w": 170
+    },
+    "landing_why": "The pale stone wall above the mother's head: 94 percent of the window is stone in the same colour, with thin joints. The pull-back finds the golden headscarf first, then the sad boy, and at last his pot.",
+    "risk": "The lowest risk of all: the same kind of wall worked in row 14, and there is no three-leaf pot in this picture. But in row 14 the wall showed its side in depth and got strong shadows, so the prompt now says flat from the front and evenly lit. Watch for invented doors or windows. In the pull-back the lower edge of the screen crosses the plant for about two frames; that is the true painting, nothing is added.",
+    "plan_b": "A smooth sand-coloured plaster wall without joints slides in from the right, with the same landing spot.",
+    "he": "קיר אבן ארוך עובר מולנו, כאילו הולכים ברחוב ומחפשים את הילד שחסר."
+   },
+   {
+    "from": "p14",
+    "to": "p15",
+    "cover": "A palace wall in deep blue with golden flowers glides past: the ornament that is only a narrow strip beside Amitai's door becomes the great wall of the palace to which he is brought.",
+    "prompt": "A curly-haired boy holds a small clay pot by a blue door, his mother beside him. Everyone stays in place and only blinks; the pot stays exactly as painted; camera and light stay still. At once, close to us and in front of everything, an unbroken palace wall slides in from the left and on past the right edge, seen flat from the front: deep blue with golden flowers, like the painted strip beside the door. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: soft breeze. No speech, no music.",
+    "direction": "from left",
+    "landing": {
+     "x": 920,
+     "y": 80,
+     "w": 140
+    },
+    "landing_why": "The back of the throne: the same deep blue with golden sprays, and no face in the window. The wall becomes the throne; the pull-back shows the king's smile first, then the princess, then the boy with his pot.",
+    "risk": "The edge passes the plant in about two frames: all three leaves must be there before it, and none may be seen after it. The golden flowers must not turn into letter-like signs or a pointed arch. If a thin strip stays open at the right edge, as at the end of row 11, enlarge the end of the clip by about 5 percent. The prompt no longer counts the king's men, because the closer last view of the trial cut shows only one of them.",
+    "plan_b": "A deep-blue palace curtain with small golden flowers slides in from the left, with the same landing spot.",
+    "he": "קיר כחול עם פרחי זהב עובר, והופך לכיסא של המלך."
+   },
+   {
+    "from": "p15",
+    "to": "p16",
+    "cover": "The heavy red curtain of the throne hall, with big flowers in golden lines, is drawn after the king's happy word, and its red becomes the big flower that an ashamed boy holds.",
+    "prompt": "A king bends from his throne toward a curly-haired boy who holds up a small clay pot. Everyone stays in place and only blinks; the king's hand and the pot do not move; camera and light stay still. At once, close to us and in front of everything, a wide, heavy curtain slides in from the right and on past the left edge, hanging straight: deep red with big flowers in golden lines. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: softly rustling cloth. No speech, no music.",
+    "direction": "from right",
+    "landing": {
+     "x": 232,
+     "y": 628,
+     "w": 150
+    },
+    "landing_why": "The big red flower of the boy at the left: the same deep red and the same golden lines. I moved the window a little down, because the old one showed a bit of the boy's skin in its upper left corner. The pull-back shows his lowered face, then Amitai's curls and the king with the seed.",
+    "risk": "The king's fingertips are only about 16 pixels above the small plant, so check first that hand and pot do not move. The edge passes the plant in one or two frames. A curtain may stop just before the left edge; then enlarge the end of the clip by about 5 percent. If the pull-back goes out to the whole picture, the lower edge of the screen cuts the plant for about five frames; in the first view of the trial cut the plant is not in the picture.",
+    "plan_b": "A plain deep-red cloth with a few soft folds and no flowers slides in from the right, with the same landing spot.",
+    "he": "וילון אדום עם פרחים גדולים נסגר, והופך לפרח שמחזיק ילד אחר."
+   },
+   {
+    "from": "p16",
+    "to": "p17",
+    "cover": "The huge golden flower of an ashamed boy comes so close that we see nothing else; then it is gone, and in its golden light stands the small, true plant.",
+    "prompt": "Painted close view: two boys with lowered eyes hold clay pots with huge flowers, one violet, one golden yellow. At once the golden-yellow flower comes straight toward us, calmly, larger and larger, until we see only its broad golden petals, lying close over one another. By the middle of the clip these petals cover the whole picture, all four corners, closed, solid and opaque, until the last frame. Only this one flower moves; the boys, the camera and the light stay still. Flat matte gouache with paper grain and fine golden lines. Sound: a light rustle, a soft breeze. No speech, no music.",
+    "direction": "toward us",
+    "landing": {
+     "x": 548,
+     "y": 760,
+     "w": 340
+    },
+    "landing_why": "The small plant itself, whole from the first moment, with all three leaves and the rim of its pot, in golden light before the king's blue robe: the gold of the petals turns into this light. The pull-back to the first view of the trial cut (x 600, y 690, width 1200) never cuts a leaf.",
+    "risk": "The flower needs a start view of its own: in p16 the two ashamed boys at x 880, y 710, width 640. There the flower is almost 30 percent of the width, and Amitai's pot is outside the picture, so nothing can happen to his three leaves. The last view of the trial cut (x 470, y 745, width 620) does not show this flower: let that shot glide from Amitai to the two boys first. A corner may stay open between the petals; then enlarge the clip a little.",
+    "plan_b": "The king's blue robe, the largest surface beside Amitai, comes straight toward us until its cloth fills everything, with the same landing spot.",
+    "origin": [
+     992,
+     456
+    ],
+    "he": "פרח זהב ענק מתקרב עד שרואים רק אותו. ואז הוא נעלם, ונשאר הצמח הקטן."
+   },
+   {
+    "from": "p17",
+    "to": "p18",
+    "cover": "A closed wall of small white blossoms with golden centres comes in from the left, the first greeting of the tree into which the small plant has turned.",
+    "prompt": "A curly-haired boy, a girl and an old king bend over a small clay pot with one little plant. Everyone stays in place and only blinks; pot and plant stay exactly as painted; camera and light stay still. At once, close to us and in front of everything, a closed wall of small white blossoms with golden centres, overlapping like roof tiles, slides in from the left and on past the right edge. By the middle of the clip it covers the whole picture, all four corners, solid and opaque, until the last frame. Flat matte gouache with paper grain. Sound: a soft breeze. No speech, no music.",
+    "direction": "from left",
+    "landing": {
+     "x": 530,
+     "y": 210,
+     "w": 320
+    },
+    "landing_why": "The fullest part of the tree's crown: the same white blossoms with golden centres, and no face in the window. The tree stays near the middle while the boy, the princess and the king appear; the first view of the trial cut (x 600, y 345, width 1200) fits this well.",
+    "risk": "The plant stands large and shining in the middle, so it is half hidden for about three frames, longer than on most pages: check every one of them. Blossoms are round and can leave gaps. I left green out of the prompt on purpose, because green beside the pot could look like more leaves; if the model adds green there or lets the plant bloom, take plan B.",
+    "plan_b": "A cream cloth painted all over with white blossoms slides in from the left with a straight edge, with the same landing spot.",
+    "he": "קיר של פריחה לבנה נכנס, והופך לצמרת של העץ."
+   }
+  ],
+  "most_likely_to_fail": [
+   "p16 to p17, the golden flower: it needs its own start view, its petals can leave a corner open, and the model may open the flower or move the camera.",
+   "p05 to p06, the hundred seeds: the model has only one tiny seed to start from, nothing like it was in the tests, and the seeds may look like real beans or leave gaps along the upper edge.",
+   "p17 to p18, the white blossoms: round blossoms can leave gaps, and they pass the largest and brightest three-leaf plant of the film, which the model may let bloom."
+  ],
+  "best_test": "p14 to p15: both pictures are already 16:9 and both show the pot with three leaves. After it p16 to p17, the riskiest one.",
+  "notes": [
+   "How I checked: I opened all 19 pictures and both test sheets, cut out every landing spot, and played every pull-back through with the still pictures. Nothing was generated, no credits were spent, and nothing in the project was changed. Two things only a paid clip can show: how well the invented surfaces match the painting, and how the widened sides of the tall pictures look, because these do not exist yet.",
+   "Most likely to fail: p16 to p17 (golden flower), p05 to p06 (hundred seeds) and p17 to p18 (white blossoms). Best single test before spending on all of them: p14 to p15.",
+   "Five covers are new. The bird, the single seed and the dove are too small in the start picture to ever fill four corners. So p02 to p03 now has a red festive cloth, p05 to p06 has all the hundred seeds, and p06 to p07 has the clay wall of Amitai's house. In p09 to p10 the pot itself comes toward us instead of a dive into its earth, because large bare earth tempts the model to put a plant into it. In p16 to p17 the golden flower replaces the violet one, which has gaps between its petals.",
+   "Five covers keep their idea in a safer form. The night (p08 to p09) is a sheet of paint and no longer a cloth, because the cloth in the tests got a patterned hem and sparks. The scroll (p12 to p13) is a flat sheet without its roll. The flower wall (p10 to p11) has only red petals and comes from the left instead of from above. The water (p07 to p08) rises from below, so that it hides the pot first. The house door (p11 to p12) is now called a wall of wooden boards, so that no framed door swings open.",
+   "Landing spots: I moved six, in p03, p06, p07, p08, p16 and p17. The old spot in p06 showed Amitai's forehead and an eyebrow, the one in p16 a bit of a boy's skin. All 18 now lie inside their files and show no face. The numbers for p05 belong to the old crop; landings.py already adds the 30 pixels for the new one.",
+   "All prompts now have the same order: what is in the picture, who stays still, what comes from which side, full cover by the middle of the clip. I ask for the middle because in the tests the cover was complete only after about 3 to 3.5 seconds. The prompts name only what is visible both in the whole picture and in the closer last view of the trial cut, because the model may paint anything that is named but missing. The words leaf, leaves and grow are in no prompt.",
+   "Start pictures must have no painted border. In test rows 3, 9, 14 and 18 the cover stayed inside the border, so the corners never closed.",
+   "Two scenes need a different last view, or their transition cannot work well: p09 should end on x 640, y 1180, width 880, and p16 on x 880, y 710, width 640.",
+   "Family and rhythm: sixteen covers are calm surfaces from the palace, the house and the garden. Only the pot with bare earth and the big false flower come toward us, and both times the small true plant stands there afterwards. No two neighbours come from the same side. Two pairs of neighbours are close in colour: light-blue water and dark-blue night (p07 to p08, p08 to p09), and cream paper and honey-coloured stone (p12 to p13, p13 to p14). In both pairs the second one comes from the opposite side.",
+   "In the edit: play the covering in about one second. The edge then passes the small plant in one to three frames; check these one by one or cut them out. Start the dissolve at the first frame that is completely covered. If a thin strip stays open, enlarge the end of the clip by about 5 percent. Take the enlarged start from the painting, not from a finished clip.",
+   "While the picture pulls back, the lower edge of the screen cuts the plant for a moment: about three frames in p12, two in p14, two in p15, and five in p16 if it goes out to the whole picture. This is the true painting, so nothing false is added, but the rule is three leaves at all times, so please look at these frames.",
+   "Two things in the paintings themselves, outside the transitions. The seed is dark brown in p05 but pale gold in p06 and p07, and a layer of brown seeds makes this easier to notice. And there are already domes in the pictures, for example a turquoise one on the cover and a golden one in the town of p08 (near x 1075, y 45). No transition adds one."
+  ]
+ },
  "pages": [
   {
    "id": "cover",

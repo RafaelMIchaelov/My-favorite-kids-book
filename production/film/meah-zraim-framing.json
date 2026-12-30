@@ -1,5 +1,6 @@
 {
  "cover": {
+  "picture": "assets/frames/meah-zraim/full/cover_r2_1.jpg",
   "rows": [
    0,
    1607
@@ -8,11 +9,39 @@
    1200,
    1607
   ],
-  "full_width_16_9": 2857,
-  "invented": 1657,
-  "free": false
+  "widen": true,
+  "invented_width": 1657,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     338,
+     1200
+    ],
+    [
+     600,
+     345,
+     1200
+    ],
+    0.45
+   ],
+   [
+    [
+     600,
+     345,
+     1200
+    ],
+    [
+     600,
+     700,
+     1200
+    ],
+    0.55
+   ]
+  ]
  },
  "p01": {
+  "picture": "assets/frames/meah-zraim/full/p01_r2_1.jpg",
   "rows": [
    0,
    1607
@@ -21,11 +50,26 @@
    1200,
    1607
   ],
-  "full_width_16_9": 2857,
-  "invented": 1657,
-  "free": false
+  "widen": true,
+  "invented_width": 1657,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     545,
+     1200
+    ],
+    [
+     600,
+     480,
+     1060
+    ],
+    1
+   ]
+  ]
  },
  "p02": {
+  "picture": "assets/frames/meah-zraim/full/p02_r2_2.jpg",
   "rows": [
    225,
    1045
@@ -34,11 +78,26 @@
    1200,
    820
   ],
-  "full_width_16_9": 1458,
-  "invented": 258,
-  "free": false
+  "widen": true,
+  "invented_width": 258,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     338,
+     1200
+    ],
+    [
+     570,
+     320,
+     1130
+    ],
+    1
+   ]
+  ]
  },
  "p03": {
+  "picture": "assets/frames/meah-zraim/full/p03_r3_1.jpg",
   "rows": [
    0,
    1607
@@ -47,11 +106,26 @@
    1200,
    1607
   ],
-  "full_width_16_9": 2857,
-  "invented": 1657,
-  "free": false
+  "widen": true,
+  "invented_width": 1657,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     400,
+     1200
+    ],
+    [
+     600,
+     1180,
+     1200
+    ],
+    1
+   ]
+  ]
  },
  "p04": {
+  "picture": "assets/film/meah-zraim/frames/p04_fixed.jpg",
   "rows": [
    0,
    1607
@@ -60,24 +134,54 @@
    1200,
    1607
   ],
-  "full_width_16_9": 2857,
-  "invented": 1657,
-  "free": false
+  "widen": true,
+  "invented_width": 1657,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     1230,
+     1200
+    ],
+    [
+     600,
+     430,
+     1200
+    ],
+    1
+   ]
+  ]
  },
  "p05": {
+  "picture": "assets/film/meah-zraim/frames/p05_fixed.jpg",
   "rows": [
-   340,
-   1015
+   310,
+   985
   ],
   "size": [
    1200,
    675
   ],
-  "full_width_16_9": 1200,
-  "invented": 0,
-  "free": true
+  "widen": false,
+  "invented_width": 0,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     337.5,
+     1200
+    ],
+    [
+     520,
+     298,
+     1040
+    ],
+    1
+   ]
+  ]
  },
  "p06": {
+  "picture": "assets/film/meah-zraim/frames/p06_fixed.jpg",
   "rows": [
    140,
    1265
@@ -86,11 +190,39 @@
    1200,
    1125
   ],
-  "full_width_16_9": 2000,
-  "invented": 800,
-  "free": false
+  "widen": true,
+  "invented_width": 800,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     338,
+     1200
+    ],
+    [
+     590,
+     320,
+     1120
+    ],
+    0.5
+   ],
+   [
+    [
+     600,
+     860,
+     920
+    ],
+    [
+     600,
+     880,
+     860
+    ],
+    0.5
+   ]
+  ]
  },
  "p07": {
+  "picture": "assets/frames/meah-zraim/full/p07_r2_1.jpg",
   "rows": [
    430,
    1200
@@ -99,11 +231,39 @@
    1200,
    770
   ],
-  "full_width_16_9": 1369,
-  "invented": 169,
-  "free": false
+  "widen": true,
+  "invented_width": 169,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     338,
+     1200
+    ],
+    [
+     560,
+     312,
+     1100
+    ],
+    0.55
+   ],
+   [
+    [
+     560,
+     590,
+     640
+    ],
+    [
+     560,
+     600,
+     580
+    ],
+    0.45
+   ]
+  ]
  },
  "p08": {
+  "picture": "assets/film/meah-zraim/frames/p08_fixed.jpg",
   "rows": [
    40,
    1190
@@ -112,11 +272,26 @@
    1200,
    1150
   ],
-  "full_width_16_9": 2044,
-  "invented": 844,
-  "free": false
+  "widen": true,
+  "invented_width": 844,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     338,
+     1200
+    ],
+    [
+     600,
+     800,
+     1200
+    ],
+    1
+   ]
+  ]
  },
  "p09": {
+  "picture": "assets/film/meah-zraim/frames/p09_fixed.jpg",
   "rows": [
    0,
    1607
@@ -125,11 +300,51 @@
    1200,
    1607
   ],
-  "full_width_16_9": 2857,
-  "invented": 1657,
-  "free": false
+  "widen": true,
+  "invented_width": 1657,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     340,
+     1200
+    ],
+    [
+     600,
+     985,
+     1200
+    ],
+    1
+   ]
+  ]
+ },
+ "p10": {
+  "picture": "assets/film/meah-zraim/frames/p10_open_three.jpg",
+  "rows": null,
+  "size": [
+   1920,
+   1072
+  ],
+  "widen": false,
+  "note": "already animated; these moves follow after the clip",
+  "camera_rough_cut": [
+   [
+    [
+     1040,
+     540,
+     1180
+    ],
+    [
+     1085,
+     650,
+     800
+    ],
+    1
+   ]
+  ]
  },
  "p11": {
+  "picture": "assets/film/meah-zraim/frames/p11_fixed.jpg",
   "rows": [
    60,
    1560
@@ -138,11 +353,51 @@
    1200,
    1500
   ],
-  "full_width_16_9": 2667,
-  "invented": 1467,
-  "free": false
+  "widen": true,
+  "invented_width": 1467,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     960,
+     1200
+    ],
+    [
+     600,
+     420,
+     1200
+    ],
+    1
+   ]
+  ]
+ },
+ "p12": {
+  "picture": "assets/film/meah-zraim/frames/p12_start.jpg",
+  "rows": null,
+  "size": [
+   1920,
+   1080
+  ],
+  "widen": false,
+  "invented_width": 0,
+  "camera_rough_cut": [
+   [
+    [
+     960,
+     540,
+     1920
+    ],
+    [
+     700,
+     395,
+     1400
+    ],
+    1
+   ]
+  ]
  },
  "p13": {
+  "picture": "assets/film/meah-zraim/frames/p13_fixed.jpg",
   "rows": [
    215,
    1125
@@ -151,11 +406,51 @@
    1200,
    910
   ],
-  "full_width_16_9": 1618,
-  "invented": 418,
-  "free": false
+  "widen": true,
+  "invented_width": 418,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     338,
+     1200
+    ],
+    [
+     600,
+     312,
+     1100
+    ],
+    1
+   ]
+  ]
+ },
+ "p14": {
+  "picture": "assets/film/meah-zraim/frames/p14_start.jpg",
+  "rows": null,
+  "size": [
+   1920,
+   1080
+  ],
+  "widen": false,
+  "invented_width": 0,
+  "camera_rough_cut": [
+   [
+    [
+     960,
+     540,
+     1920
+    ],
+    [
+     730,
+     484,
+     1460
+    ],
+    1
+   ]
+  ]
  },
  "p15": {
+  "picture": "assets/frames/meah-zraim/full/p15_r3_1.jpg",
   "rows": [
    308,
    983
@@ -164,24 +459,67 @@
    1200,
    675
   ],
-  "full_width_16_9": 1200,
-  "invented": 0,
-  "free": true
+  "widen": false,
+  "invented_width": 0,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     337.5,
+     1200
+    ],
+    [
+     640,
+     316,
+     1110
+    ],
+    1
+   ]
+  ]
  },
  "p16": {
+  "picture": "assets/film/meah-zraim/frames/p16_fixed.jpg",
   "rows": [
    130,
-   1075
+   1058
   ],
   "size": [
    1200,
-   945
+   928
   ],
-  "full_width_16_9": 1680,
-  "invented": 480,
-  "free": false
+  "widen": true,
+  "invented_width": 450,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     338,
+     1200
+    ],
+    [
+     600,
+     318,
+     1120
+    ],
+    0.5
+   ],
+   [
+    [
+     470,
+     735,
+     680
+    ],
+    [
+     470,
+     745,
+     620
+    ],
+    0.5
+   ]
+  ]
  },
  "p17": {
+  "picture": "assets/frames/meah-zraim/full/p17_r3_1.jpg",
   "rows": [
    135,
    1165
@@ -190,11 +528,26 @@
    1200,
    1030
   ],
-  "full_width_16_9": 1831,
-  "invented": 631,
-  "free": false
+  "widen": true,
+  "invented_width": 631,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     338,
+     1200
+    ],
+    [
+     600,
+     690,
+     1200
+    ],
+    1
+   ]
+  ]
  },
  "p18": {
+  "picture": "assets/frames/meah-zraim/full/p18_1.jpg",
   "rows": [
    130,
    1430
@@ -203,20 +556,22 @@
    1200,
    1300
   ],
-  "full_width_16_9": 2311,
-  "invented": 1111,
-  "free": false
- },
- "p12": {
-  "free": true,
-  "note": "16:9 crop ready"
- },
- "p14": {
-  "free": true,
-  "note": "16:9 crop ready"
- },
- "p10": {
-  "free": true,
-  "note": "already animated"
+  "widen": true,
+  "invented_width": 1111,
+  "camera_rough_cut": [
+   [
+    [
+     600,
+     700,
+     1200
+    ],
+    [
+     600,
+     345,
+     1200
+    ],
+    1
+   ]
+  ]
  }
 }

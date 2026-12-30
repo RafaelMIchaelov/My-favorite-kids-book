@@ -52,6 +52,13 @@ def picture(i):
 def last_frame(i): return Image.open(f"{PAGES[i]['dir']}/{PAGES[i]['frames']:04d}.jpg").convert('RGB')
 
 
+@lru_cache(2)
+def wider(i):
+    """The picture with mirrored borders, so that a window near its edge never looks outside."""
+    im = picture(i); m = min(im.width, im.height) // 2
+    return Image.fromarray(np.pad(np.asarray(im), ((m, m), (m, m), (0, 0)), 'reflect')), m
+
+
 def view(i, win):
     im = picture(i); x, y, w = win; w = min(w, im.width, im.height * 16 / 9); h = w * 9 / 16
     x = min(max(x, w / 2), im.width - w / 2); y = min(max(y, h / 2), im.height - h / 2)
@@ -123,9 +130,9 @@ def covered(i, t, under):
     g = PAGES[i]['enter']; e = soft((t - PAGES[i]['start'] + COVER) / COVER); way = g['direction']
     P = view(i, g['spot']); amp = 74
     if way == 'toward us':                                            # a torn round piece that grows from `origin` until it is everything
-        s = .05 + 1.0 * e ** 1.6; x, y, w = g['spot']; q = w / W / s; im = picture(i)
+        s = .05 + 1.0 * e ** 1.6; q = g['spot'][2] / W / s; im, m = wider(i); x, y = g['spot'][0] + m, g['spot'][1] + m
         ox, oy = g.get('origin', [W / 2, H / 2]); cx, cy = ox + (W / 2 - ox) * ease(e * 1.2), oy + (H / 2 - oy) * ease(e * 1.2)
-        big = np.asarray(im.transform((W, H), Image.AFFINE, (q, 0, x - cx * q, 0, q, y - cy * q), Image.BICUBIC, fillcolor=(246, 236, 214)), np.float32)
+        big = np.asarray(im.transform((W, H), Image.AFFINE, (q, 0, x - cx * q, 0, q, y - cy * q), Image.BICUBIC), np.float32)
         dx, dy = XX - cx, YY - cy; r = np.hypot(dx, dy); L = rough_line(2048, i); ang = ((np.arctan2(dy, dx) / (2 * np.pi) + 1) * 2048).astype(int) % 2048
         return lay(under, big, s * (math.hypot(W, H) / 2 + 30) * (1 + .16 * L[ang]) - r)
     if way in ('from right', 'from left'):

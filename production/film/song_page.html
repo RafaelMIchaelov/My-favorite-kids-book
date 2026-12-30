@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>השיר של מאה זרעים</title>
+<meta name="claude:search" content="דף הכנה לסרט המושר מאה זרעים. מעתיקים ממנו ל-Suno את מילות השיר, את השם ואת הסגנון, בעברית או באנגלית, ורואים את הסרט סצנה אחרי סצנה: הציור, השורות שמושרות עליו והמעבר המצויר שמוביל אליו. נראה כמו ספר ילדים מצויר בגואש, עם נער, עציץ וגן של ארמון. Song sheet, lyrics to copy, storyboard, scene list with transitions.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Rubik:wght@400;500;600&display=swap">
+<style>
+:root{
+  --paper:#FBF6EC; --ink:#24305E; --soft:#5A6182; --line:#D3C4A4; --gold:#8A540A;
+  --deep:#24305E; --on-deep:#FBF6EC; --on-deep-soft:#C9CEE2; --deep-line:#46538A; --btn:#FBF6EC; --btn-ink:#24305E;
+  --serif:"Frank Ruhl Libre","Noto Serif Hebrew","David",Georgia,serif; --sans:"Rubik","Assistant","Segoe UI",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0F1530; --ink:#EDE6D6; --soft:#A9B0C8; --line:#2C3760; --gold:#E3AE4F;
+  --deep:#18213F; --deep-line:#36426F; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0F1530; --ink:#EDE6D6; --soft:#A9B0C8; --line:#2C3760; --gold:#E3AE4F;
+  --deep:#18213F; --deep-line:#36426F; color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;text-wrap:balance}
+bdi{unicode-bidi:isolate}
+
+/* first screen: the book's cover beside (on phones: above) what to do in Suno */
+.top{display:grid;background:var(--deep);color:var(--on-deep)}
+.cover{position:relative;overflow:hidden}
+.cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.cover header{position:absolute;inset:0 0 auto;padding:22px 16px 0;text-align:center;color:#24305E}   /* the painted sky is pale in both themes */
+.cover h1{font-weight:900;font-size:clamp(42px,12vw,60px)}
+.cover p{margin:4px 0 0;font:500 19px/1.3 var(--serif);color:#6B4306}
+.do{padding:24px max(18px,env(safe-area-inset-right,0px)) 26px max(18px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:16px;justify-content:center}
+.do h2{font-size:32px;font-weight:700}
+.lang{display:inline-flex;align-self:start;border:1px solid var(--deep-line);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:var(--on-deep-soft);border-radius:999px;min-height:44px;padding:0 20px;font-weight:500}
+.lang button[aria-pressed="true"]{background:var(--btn);color:var(--btn-ink)}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+ol>li{padding:13px 0;border-top:1px solid var(--deep-line);display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+ol>li>span{flex:1 1 230px;max-width:46ch}
+.copy{flex:none;min-height:46px;padding:0 20px;border:0;border-radius:12px;background:var(--btn);color:var(--btn-ink);font-weight:600}
+.copy.quiet{background:none;color:var(--on-deep);border:1px solid var(--on-deep-soft)}
+details{border-top:1px solid var(--deep-line)}
+summary{min-height:46px;display:flex;align-items:center;gap:10px;cursor:pointer;color:var(--on-deep-soft);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);flex:none;margin-inline:3px}
+details[open]>summary::before{transform:rotate(225deg)}
+details pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 14px;font:17px/1.6 var(--serif);max-height:340px;overflow-y:auto;padding-inline-end:8px;user-select:text;-webkit-user-select:text}
+details .pair{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* the film, scene after scene */
+main{max-width:1240px;margin:0 auto;padding:40px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
+main>h2{font-size:clamp(32px,6vw,44px);font-weight:900}
+main>p{margin:8px 0 26px;color:var(--soft);max-width:62ch}
+.film{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:34px 24px}
+.scene{margin:0;display:flex;flex-direction:column}
+.scene img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:var(--line)}
+.scene h3{font-size:15px;font-family:var(--sans);font-weight:500;color:var(--soft);margin:10px 0 2px;line-height:1.4}
+.scene h3 b{color:var(--ink);font-weight:600}
+.scene q{display:block;quotes:none;font:500 21px/1.42 var(--serif)}
+.scene .quiet{color:var(--soft);font:400 18px/1.42 var(--serif)}
+.scene .t{margin:10px 0 0;padding-top:9px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+.scene .t b{color:var(--gold);font-weight:600}
+@media (min-width:700px){
+  .top{grid-template-columns:minmax(0,44fr) minmax(0,56fr)}
+  .cover{min-height:600px}.cover img{position:absolute;inset:0}
+  .cover h1{font-size:clamp(42px,5vw,62px)}.cover header{padding-top:22px}
+  .do{padding-inline:clamp(24px,4vw,64px);max-width:720px}
+}
+@media (max-width:699px){.cover{aspect-ratio:940/1040}}
+</style>
+</head>
+<body>
+<section class="top" aria-label="השיר ל-Suno">
+  <div class="cover">
+    <img src="img/hero-phone.jpg" alt="אמיתי בגן הארמון, מחזיק עציץ קטן עם שלושה עלים" width="940" height="1100">
+    <header><h1>מאה זרעים</h1><p>השיר והסרט</p></header>
+  </div>
+  <div class="do">
+    <h2>להכנת השיר ב-<bdi>Suno</bdi></h2>
+    <div class="lang" role="group" aria-label="שפת השיר">
+      <button type="button" id="lang-he" aria-pressed="true">עברית</button><button type="button" id="lang-en" aria-pressed="false" lang="en">English</button>
+    </div>
+    <ol>
+      <li><span>פותחים את השיר "התוף של מרים", לוחצים על <bdi>⋯</bdi>, אחר כך <bdi>Remix</bdi> ואז <bdi>Reuse Prompt</bdi>. כך נכנס אותו סגנון בדיוק.</span></li>
+      <li><span>מוחקים את המילים הישנות ומדביקים את החדשות.</span><button type="button" class="copy" id="copy-lyrics">העתקת המילים</button></li>
+      <li><span>מחליפים את שם השיר.</span><button type="button" class="copy" id="copy-title">העתקת השם</button></li>
+      <li><span>בוחרים <bdi>v6.1</bdi> ולוחצים <bdi>Create</bdi>. שתי גרסאות עולות 10 קרדיטים של <bdi>Suno</bdi>.</span></li>
+    </ol>
+    <div>
+      <details id="all-words"><summary><span>כל המילים, כמו שהן נכנסות ל-<bdi>Suno</bdi></span></summary><pre id="lyrics" tabindex="0"></pre></details>
+      <details id="style-box"><summary><span>אם הסגנון הישן לא נכנס לבד</span></summary>
+        <div class="pair"><button type="button" class="copy quiet" id="copy-style">העתקת הסגנון</button><button type="button" class="copy quiet" id="copy-exclude">העתקת מה לא לכלול</button></div>
+        <pre id="style" dir="ltr" lang="en" tabindex="0"></pre>
+      </details>
+    </div>
+    <span id="say" role="status" hidden></span>
+  </div>
+</section>
+<main>
+  <h2>הסרט, סצנה אחרי סצנה</h2>
+  <p>השורות שמושרות על כל ציור, והמעבר המצויר שמביא אותנו אליו.</p>
+  <div class="film" id="film"></div>
+</main>
+<script>
+{
+  const D = /*DATA*/null;
+  const $ = id => document.getElementById(id);
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  let lang = 'he';
+  try { if (localStorage.getItem('song-lang') === 'en') lang = 'en'; } catch {}
+
+  const draw = () => {
+    for (const l of ['he', 'en']) $('lang-' + l).setAttribute('aria-pressed', String(l === lang));
+    const s = D.song[lang], pre = $('lyrics');
+    pre.textContent = s.lyrics; pre.dir = lang === 'he' ? 'rtl' : 'ltr'; pre.lang = lang;
+    $('style').textContent = s.style + '\n\nExclude: ' + s.exclude;
+    $('film').replaceChildren(...D.scenes.map(c => {
+      const f = el('figure', 'scene'), im = el('img');
+      im.src = 'img/' + c.id + '.jpg'; im.alt = ''; im.width = 800; im.height = 450; im.loading = 'lazy';
+      const h = el('h3'); h.append(el('b', '', c.id === 'cover' ? 'פתיחה' : 'עמוד ' + c.n));
+      f.append(im, h);
+      if (c[lang].length) for (const t of c[lang]) { const q = el('q', '', t); q.dir = lang === 'he' ? 'rtl' : 'ltr'; q.lang = lang; f.append(q); }
+      else f.append(el('span', 'quiet', 'מוזיקה בלי מילים'));
+      if (c.t) { const p = el('p', 't'); p.append(el('b', '', 'המעבר לכאן: '), c.t); f.append(p); }
+      return f;
+    }));
+  };
+
+  const said = (b, text) => { const was = b.dataset.was || (b.dataset.was = b.textContent); b.textContent = text; $('say').hidden = false; $('say').className = 'sr'; $('say').textContent = text; clearTimeout(b.t); b.t = setTimeout(() => { b.textContent = was; }, 2200); };
+  const pick = node => { const r = document.createRange(); r.selectNodeContents(node); const g = getSelection(); g.removeAllRanges(); g.addRange(r); };
+  const copy = (id, text, box, node) => $(id).addEventListener('click', e => {
+    const b = e.currentTarget, manual = () => { if (box) { $(box).open = true; pick($(node)); said(b, 'הטקסט מסומן להעתקה'); } else said(b, D.song[lang].title); };
+    try { navigator.clipboard.writeText(text()).then(() => said(b, 'הועתק'), manual); } catch { manual(); }
+  });
+  copy('copy-lyrics', () => D.song[lang].lyrics, 'all-words', 'lyrics');
+  copy('copy-title', () => D.song[lang].title);
+  copy('copy-style', () => D.song[lang].style, 'style-box', 'style');
+  copy('copy-exclude', () => D.song[lang].exclude, 'style-box', 'style');
+  for (const l of ['he', 'en']) $('lang-' + l).addEventListener('click', () => { lang = l; try { localStorage.setItem('song-lang', l); } catch {} draw(); });
+  draw();
+}
+</script>
+</body>
+</html>

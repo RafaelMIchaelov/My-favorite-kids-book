@@ -17,11 +17,10 @@ for k in IDS:
     x, y, w = WIN.get(k, [im.width / 2, im.height / 2, min(im.width, im.height * 16 / 9)]); h = w * 9 / 16; y = min(max(y, h / 2), im.height - h / 2)
     im.crop((round(x - w / 2), round(y - h / 2), round(x + w / 2), round(y + h / 2))).resize((800, 450), Image.LANCZOS).save(f'{OUT}/img/{k}.jpg', quality=78, optimize=True, progressive=True)
 g = FR['cover']; im = Image.open(f"{ROOT}/{g['picture']}").convert('RGB')
-im.crop((0, 300, 1200, 1100)).save(OUT + '/img/hero.jpg', quality=82, optimize=True, progressive=True)       # wide screens
-im.crop((130, 60, 1070, 1160)).save(OUT + '/img/hero-phone.jpg', quality=80, optimize=True, progressive=True)  # phones: the empty sky above the boy holds the title
+im.crop((130, 60, 1070, 1160)).save(OUT + '/img/hero.jpg', quality=80, optimize=True, progressive=True)   # the empty sky above the boy holds the title
 
 
-def lyric(lang): return '\n\n'.join('\n'.join([s['tag']] + [l['text'] for l in s['lines']]) for s in SONG[lang]['sections'])
+def lyric(lang): return '\n\n'.join('\n'.join([s['tag']] + [l.get('suno') or l['text'] for l in s['lines']]) for s in SONG[lang]['sections'])   # "suno": the spelling the singer reads best
 
 
 scenes = []
